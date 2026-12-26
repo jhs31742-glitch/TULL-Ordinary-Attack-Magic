@@ -1,9 +1,9 @@
 {
   "format": "TOAM_SOURCE_MANIFEST_GIT_BLOB_V2",
-  "version": "1.0.5",
-  "checkpoint": "SE_AE_EXPERIMENTAL_2026_11_18",
+  "version": "1.0.6",
+  "checkpoint": "R4_SE_AE_ART_REQUEST",
   "verification": {
-    "nativeSourceFiles": 113,
+    "nativeSourceFiles": 114,
     "nativeSourceExact": true,
     "static": "PASS_WITH_RUNTIME_LIMITS",
     "build": "PASS_AMD64",
@@ -14,21 +14,26 @@
     "1.5.97.0",
     "1.6.1170.0"
   ],
-  "dependencies": "DEPENDENCIES.lock.json and both gitlinks unchanged",
-  "DLLSHA256": "A8B407613E08223EBE995A08EFF17C2C591E37F50FDE3AF0C8E65FC32AB0E058",
-  "publication": "PUBLIC_GITHUB_EXPERIMENTAL_PRERELEASE_AUTHORIZED_2026_11_18",
-  "pluginRecordSources": "Historical 1.0.3 authoring snapshot. Current low-drop ESPs are in the 1.0.5 release install archives.",
-  "checksumConvention": "git_blob_sha1 hashes the exact Git blob header and bytes. sha256 is additionally supplied for changed native files. This manifest excludes itself.",
+  "dependencies": "See DEPENDENCIES.lock.json and Recovery/README.md",
+  "DLLSHA256": "B6AAE55C4AA1E7A6237ACE0A65F0B072C8A1BE09C97B94E1023E29F4CAF0FFD5",
+  "publication": "DEVELOPMENT_ARCHIVE_PRERELEASE",
+  "pluginRecordSources": "Historical 1.0.3 authoring snapshot. Current ESPs are in the 1.0.6 main ZIP.",
+  "checksumConvention": "git_blob_sha1 and bytes describe index blobs, excluding this manifest and submodule contents. Release archives use SHA-256.",
   "packages": [
-    {
-      "name": "TOAM_1.0.5_SE_AE_Main.zip",
-      "bytes": 34693729,
-      "sha256": "8CD679B7D47ECE679F298D74C2054B011A9718F59F0F3D777549760BAF3E3AE2"
-    },
     {
       "name": "TOAM_1.0.5_SE_AE_Stances_Addon.zip",
       "bytes": 10278,
       "sha256": "1AA107D582D0AF70621B51FA6FBEECA9CD8172B34339D375C03CD935B1B69649"
+    },
+    {
+      "name": "TOAM_1.0.6_SE_AE_Main.zip",
+      "bytes": 35233667,
+      "sha256": "9F8E80BA3ABF6B45EFC512D1444614EF2122F4C04F10203795EB85293E72CE7F"
+    },
+    {
+      "name": "TOAM_1.0.6_DLL_Hotfix.zip",
+      "bytes": 523117,
+      "sha256": "9D52196CF33A2F836201A472EB92DCDF2E40F035702CAD7AAA08E466489DACB4"
     }
   ],
   "submodules": [
@@ -44,1386 +49,1433 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 8,
-      "git_blob_sha1": "fa1385d99a319b43c06f5309d1aae9fdd3adea46"
+      "git_blob_sha1": "fa1385d99a319b43c06f5309d1aae9fdd3adea46",
+      "bytes": 8
     },
     {
       "path": ".gitignore",
-      "bytes": 134,
-      "git_blob_sha1": "dd3c161d60ab9f7490a9a9156f8e0ca03d1d1bdd"
+      "git_blob_sha1": "dd3c161d60ab9f7490a9a9156f8e0ca03d1d1bdd",
+      "bytes": 134
     },
     {
       "path": ".gitmodules",
-      "bytes": 205,
-      "git_blob_sha1": "1971a9aee762e81134802f2ce385dd52fa7ab620"
+      "git_blob_sha1": "1971a9aee762e81134802f2ce385dd52fa7ab620",
+      "bytes": 205
     },
     {
       "path": "AGENTS.md",
-      "bytes": 3116,
-      "git_blob_sha1": "5aa4c60a90a51b7a1eed7f3dc64bd364b432bd0d"
+      "git_blob_sha1": "5aa4c60a90a51b7a1eed7f3dc64bd364b432bd0d",
+      "bytes": 3116
     },
     {
       "path": "ArtTools/Books/ART_DIRECTION_AND_TEXT.txt",
-      "bytes": 959,
-      "git_blob_sha1": "70815a566a12da03b0fb3fdd21a1a0de6e7a6343"
+      "git_blob_sha1": "70815a566a12da03b0fb3fdd21a1a0de6e7a6343",
+      "bytes": 959
     },
     {
       "path": "ArtTools/Books/BACK_COVER_GENERATION.json",
-      "bytes": 535,
-      "git_blob_sha1": "b8da3c950c758c2cc50509bee6f55808f931e21b"
+      "git_blob_sha1": "b8da3c950c758c2cc50509bee6f55808f931e21b",
+      "bytes": 535
     },
     {
       "path": "ArtTools/Books/History/014_BOOK_UV_AUDIT.py",
-      "bytes": 736,
-      "git_blob_sha1": "b2b06b0a80e8da9f55aeb9d43cc434405ffb05c8"
+      "git_blob_sha1": "b2b06b0a80e8da9f55aeb9d43cc434405ffb05c8",
+      "bytes": 736
     },
     {
       "path": "ArtTools/Books/History/015_MESH_AUTHOR.cpp",
-      "bytes": 2617,
-      "git_blob_sha1": "2f6781fbd234e6b0e068c07c845be722a452f2d5"
+      "git_blob_sha1": "2f6781fbd234e6b0e068c07c845be722a452f2d5",
+      "bytes": 2617
     },
     {
       "path": "ArtTools/Books/History/017_BSA_BOOK_EXTRACT.py",
-      "bytes": 3958,
-      "git_blob_sha1": "26d31a7c0dc0e2c0ac08f20ff19c357ce0ecb02d"
+      "git_blob_sha1": "26d31a7c0dc0e2c0ac08f20ff19c357ce0ecb02d",
+      "bytes": 3958
     },
     {
       "path": "ArtTools/Books/History/022_BOOK_ASSET_AUTHOR_R2.py",
-      "bytes": 9502,
-      "git_blob_sha1": "98e12a4719b9a474f1cab07d1c60a78e813d797e"
+      "git_blob_sha1": "98e12a4719b9a474f1cab07d1c60a78e813d797e",
+      "bytes": 9502
     },
     {
       "path": "ArtTools/Books/History/023_BOOK_FINALIZE_R3.py",
-      "bytes": 5034,
-      "git_blob_sha1": "bfe588718589008469b3524386a24f338cbc1f32"
+      "git_blob_sha1": "bfe588718589008469b3524386a24f338cbc1f32",
+      "bytes": 5034
     },
     {
       "path": "ArtTools/Books/IMAGEGEN_PROMPTS.json",
-      "bytes": 4662,
-      "git_blob_sha1": "cf0b7bc360a20c9d8913552aa9a08e6358f03c83"
+      "git_blob_sha1": "cf0b7bc360a20c9d8913552aa9a08e6358f03c83",
+      "bytes": 4662
     },
     {
       "path": "ArtTools/Circles/ChargeCannon_r3/gen_nifs.py",
-      "bytes": 13314,
-      "git_blob_sha1": "d6db60ffc319454309caba4c469ec24d3e4eb245"
+      "git_blob_sha1": "d6db60ffc319454309caba4c469ec24d3e4eb245",
+      "bytes": 13314
     },
     {
       "path": "ArtTools/Circles/ChargeCannon_r3/make_textures.py",
-      "bytes": 10763,
-      "git_blob_sha1": "e7f37e2c19d7c0542e70b4bd6127d550cfacae7b"
+      "git_blob_sha1": "e7f37e2c19d7c0542e70b4bd6127d550cfacae7b",
+      "bytes": 10763
     },
     {
       "path": "ArtTools/Circles/ChargeCannon_r3/nifbuild.cpp",
-      "bytes": 7069,
-      "git_blob_sha1": "e82c39c95d44cc11a89c8332b125482b6f1ced6d"
-    },
-    {
-      "path": "ArtTools/Circles/ChargeCannon_r3/previews_tintable.py",
-      "bytes": 7846,
-      "git_blob_sha1": "84e216371e06f69c720e94ebd68bf0317675a427"
+      "git_blob_sha1": "e82c39c95d44cc11a89c8332b125482b6f1ced6d",
+      "bytes": 7069
     },
     {
       "path": "ArtTools/Circles/ChargeCannon_r3/previews.py",
-      "bytes": 7395,
-      "git_blob_sha1": "91b12f85ef5822df077afc39411667b94cd77153"
+      "git_blob_sha1": "91b12f85ef5822df077afc39411667b94cd77153",
+      "bytes": 7395
+    },
+    {
+      "path": "ArtTools/Circles/ChargeCannon_r3/previews_tintable.py",
+      "git_blob_sha1": "84e216371e06f69c720e94ebd68bf0317675a427",
+      "bytes": 7846
     },
     {
       "path": "ArtTools/Circles/S03/gen_circle_parts.py",
-      "bytes": 6792,
-      "git_blob_sha1": "70a9e3cbfd76e977953a573004d011bc6502b3b1"
+      "git_blob_sha1": "70a9e3cbfd76e977953a573004d011bc6502b3b1",
+      "bytes": 6792
     },
     {
       "path": "ArtTools/Circles/S03/gen_derived.py",
-      "bytes": 9647,
-      "git_blob_sha1": "745755d8b9b1400a676905b8f861e85b9a7c5fdb"
+      "git_blob_sha1": "745755d8b9b1400a676905b8f861e85b9a7c5fdb",
+      "bytes": 9647
     },
     {
       "path": "ArtTools/Circles/S03/instance_composition.py",
-      "bytes": 2791,
-      "git_blob_sha1": "92742f46593b10d9b95eb29417ae98d147c0f617"
+      "git_blob_sha1": "92742f46593b10d9b95eb29417ae98d147c0f617",
+      "bytes": 2791
     },
     {
       "path": "ArtTools/Circles/S03/magician_mixed.candidate.json",
-      "bytes": 5382,
-      "git_blob_sha1": "8d9c1fbf79f25daf905da638d3736cd3e2af008d"
+      "git_blob_sha1": "8d9c1fbf79f25daf905da638d3736cd3e2af008d",
+      "bytes": 5382
     },
     {
       "path": "ArtTools/Circles/S03/mixed_composition.py",
-      "bytes": 4672,
-      "git_blob_sha1": "0b561d9a76411b1c92e4eac716269b7103994684"
+      "git_blob_sha1": "0b561d9a76411b1c92e4eac716269b7103994684",
+      "bytes": 4672
     },
     {
       "path": "ArtTools/Circles/S03/preservation.py",
-      "bytes": 2965,
-      "git_blob_sha1": "8dc57efa09ca32ce24e9398ce15b5de87ab31284"
+      "git_blob_sha1": "8dc57efa09ca32ce24e9398ce15b5de87ab31284",
+      "bytes": 2965
     },
     {
       "path": "ArtTools/README.md",
-      "bytes": 1163,
-      "git_blob_sha1": "8c481cb05f8f6310c51f2adb4a7d75209ba9e39d"
+      "git_blob_sha1": "8c481cb05f8f6310c51f2adb4a7d75209ba9e39d",
+      "bytes": 1163
     },
     {
       "path": "ArtTools/Staff/Fern_v010/build_model.py",
-      "bytes": 15934,
-      "git_blob_sha1": "6ddb2fe26d7329eb9f36486bb0199c718e946432"
+      "git_blob_sha1": "6ddb2fe26d7329eb9f36486bb0199c718e946432",
+      "bytes": 15934
     },
     {
       "path": "ArtTools/Staff/Fern_v010/fern_staff.meshspec",
-      "bytes": 2900714,
-      "git_blob_sha1": "6541bb633fc98aa9afb8e09ae0d3613acc1d8beb"
+      "git_blob_sha1": "6541bb633fc98aa9afb8e09ae0d3613acc1d8beb",
+      "bytes": 2900714
     },
     {
       "path": "ArtTools/Staff/Fern_v010/make_textures.py",
-      "bytes": 2259,
-      "git_blob_sha1": "e9a0e4d05ef1072ad146c9f447b1e6ff2aeef49c"
+      "git_blob_sha1": "e9a0e4d05ef1072ad146c9f447b1e6ff2aeef49c",
+      "bytes": 2259
     },
     {
       "path": "ArtTools/Staff/Fern_v010/nifassemble.cpp",
-      "bytes": 2571,
-      "git_blob_sha1": "2ac571ff770541b80cbb8ec32f5d4c37d2e61029"
+      "git_blob_sha1": "2ac571ff770541b80cbb8ec32f5d4c37d2e61029",
+      "bytes": 2571
     },
     {
       "path": "ArtTools/Staff/Fern_v010/render_exported_nif.py",
-      "bytes": 3851,
-      "git_blob_sha1": "cf04c1020b90a823ccdfdc424b9d283dfebe2fc2"
+      "git_blob_sha1": "cf04c1020b90a823ccdfdc424b9d283dfebe2fc2",
+      "bytes": 3851
     },
     {
       "path": "ArtTools/Staff/Fern_v010/verify_assets.py",
-      "bytes": 6393,
-      "git_blob_sha1": "45e2c2b6f39d78b64045493d568ad1037ff1211d"
+      "git_blob_sha1": "45e2c2b6f39d78b64045493d568ad1037ff1211d",
+      "bytes": 6393
     },
     {
       "path": "ArtTools/Staff/Fern_v020/build_model.py",
-      "bytes": 16978,
-      "git_blob_sha1": "a32a656ba158191d95d7e0eaea017eb52a68c23b"
+      "git_blob_sha1": "a32a656ba158191d95d7e0eaea017eb52a68c23b",
+      "bytes": 16978
     },
     {
       "path": "ArtTools/Staff/Fern_v020/make_rig_source.py",
-      "bytes": 3283,
-      "git_blob_sha1": "8f619df0ee0b5235a102debff7eb154a9ec9a3a0"
+      "git_blob_sha1": "8f619df0ee0b5235a102debff7eb154a9ec9a3a0",
+      "bytes": 3283
     },
     {
       "path": "ArtTools/Staff/Fern_v020/make_textures.py",
-      "bytes": 4015,
-      "git_blob_sha1": "1462e5867ca7d17707cca23a77d8638d441ab461"
+      "git_blob_sha1": "1462e5867ca7d17707cca23a77d8638d441ab461",
+      "bytes": 4015
     },
     {
       "path": "ArtTools/Staff/Fern_v020/nifassemble.cpp",
-      "bytes": 2931,
-      "git_blob_sha1": "2cd69aed13eabeb7c02b985b78d9b742ddce1f83"
+      "git_blob_sha1": "2cd69aed13eabeb7c02b985b78d9b742ddce1f83",
+      "bytes": 2931
     },
     {
       "path": "ArtTools/Staff/Fern_v020/nifskin.cpp",
-      "bytes": 3886,
-      "git_blob_sha1": "8c5b479d753f33932ca1b10792a7f0d814f6b4b6"
+      "git_blob_sha1": "8c5b479d753f33932ca1b10792a7f0d814f6b4b6",
+      "bytes": 3886
     },
     {
       "path": "ArtTools/Staff/Fern_v020/prepare_smp.py",
-      "bytes": 3511,
-      "git_blob_sha1": "774e4c124c88d6154ef7be062fc8aaadc0b234b3"
+      "git_blob_sha1": "774e4c124c88d6154ef7be062fc8aaadc0b234b3",
+      "bytes": 3511
     },
     {
       "path": "ArtTools/Staff/Fern_v020/verify_smp.py",
-      "bytes": 4769,
-      "git_blob_sha1": "3831582a2c1d4973d3103aaf5e7887952eed4d60"
+      "git_blob_sha1": "3831582a2c1d4973d3103aaf5e7887952eed4d60",
+      "bytes": 4769
     },
     {
       "path": "ArtTools/Staff/Millennial/FrierenStaff.spec",
-      "bytes": 1458163,
-      "git_blob_sha1": "aab32d24c509a09569b1a28ffcb63fe4f0e58caf"
+      "git_blob_sha1": "aab32d24c509a09569b1a28ffcb63fe4f0e58caf",
+      "bytes": 1458163
     },
     {
       "path": "ArtTools/Staff/Millennial/staff_assemble.cpp",
-      "bytes": 3079,
-      "git_blob_sha1": "9da7ac0a1d3f2a3a7e2dd9a0025d29252ba87313"
+      "git_blob_sha1": "9da7ac0a1d3f2a3a7e2dd9a0025d29252ba87313",
+      "bytes": 3079
     },
     {
       "path": "ArtTools/Staff/SMP_Withdrawn/037_SMP_AUTHOR.py",
-      "bytes": 9887,
-      "git_blob_sha1": "ffacc49d596f5b9bc22b3b1079bd6019d8e106ae"
+      "git_blob_sha1": "ffacc49d596f5b9bc22b3b1079bd6019d8e106ae",
+      "bytes": 9887
     },
     {
       "path": "ArtTools/Staff/SMP_Withdrawn/040_SMP_GATE_AUTHOR.py",
-      "bytes": 2329,
-      "git_blob_sha1": "04ab766ecd4790442a2dcf56a1fb63658531faae"
+      "git_blob_sha1": "04ab766ecd4790442a2dcf56a1fb63658531faae",
+      "bytes": 2329
     },
     {
       "path": "BUILDING.md",
-      "bytes": 4223,
-      "git_blob_sha1": "841f7831af70af7cff660d64c85cd8a6c5b1dbfc"
-    },
-    {
-      "path": "cmake/ports/directxtk/portfile.cmake",
-      "bytes": 1199,
-      "git_blob_sha1": "fc6a4faaf09e44884112f995c16baa285b8a148c"
-    },
-    {
-      "path": "cmake/ports/directxtk/vcpkg.json",
-      "bytes": 275,
-      "git_blob_sha1": "c548f7517d4beb80e465325e90bee5f521019194"
-    },
-    {
-      "path": "cmake/toolchains/clang-cl-cross.cmake",
-      "bytes": 3383,
-      "git_blob_sha1": "eb974136051eccd124dabe91043a73a5e96d3356"
-    },
-    {
-      "path": "cmake/triplets/x64-llvm-mingw-static.cmake",
-      "bytes": 424,
-      "git_blob_sha1": "1f28a18dc2d4a61bfc8cd324e0380edf4d3069a3"
-    },
-    {
-      "path": "cmake/version.rc.in",
-      "bytes": 982,
-      "git_blob_sha1": "456f800787580bc25c26eaa63b29b15dea29e934"
+      "git_blob_sha1": "35e1d1521ad9d6efe46c8a76e52fef85ded98a15",
+      "bytes": 4393
     },
     {
       "path": "CMakeLists.txt",
-      "bytes": 8969,
-      "git_blob_sha1": "4f1bec7b1991cbeb36a07bc987a25ff6204c5098",
-      "sha256": "AA073F4B730E862012E0D155BBC07530C5CFD163E6C27CB15EDD9FFBB5A6F4AB"
+      "git_blob_sha1": "4ad899508dd23af7c9a2c5cc9da7536564a8c672",
+      "bytes": 9332
     },
     {
       "path": "CMakePresets.json",
-      "bytes": 4969,
-      "git_blob_sha1": "1a6e5b848f867ec8b3866a0ea482f6c3e83f0e66"
-    },
-    {
-      "path": "DataSources/Distribution/TOAM_Stances_CID.ini",
-      "bytes": 71238,
-      "git_blob_sha1": "eed415bf3c4789d6a875cf757c81350ea91c5650"
-    },
-    {
-      "path": "DataSources/Distribution/TOAM_WorldDistribution_CID.ini",
-      "bytes": 68682,
-      "git_blob_sha1": "122f1ea5a70e2b61e90f87cfba364c5bef5e5f01"
-    },
-    {
-      "path": "DataSources/FORM_MAP.json",
-      "bytes": 291389,
-      "git_blob_sha1": "1186a557a5911339133bbf136b34311f2defc109"
-    },
-    {
-      "path": "DataSources/PluginRecords/Language/en/TULL Ordinary Attack Magic - Stances Addon.esp.json",
-      "bytes": 28442,
-      "git_blob_sha1": "b667fcd2844392c68b36269f9c1c4a54130e6010"
-    },
-    {
-      "path": "DataSources/PluginRecords/Language/en/TULL Ordinary Attack Magic.esp.json",
-      "bytes": 1059781,
-      "git_blob_sha1": "dc18f83e5649036235978562a6cdb37fb601729a"
-    },
-    {
-      "path": "DataSources/PluginRecords/Language/kr/TULL Ordinary Attack Magic - Stances Addon.esp.json",
-      "bytes": 29502,
-      "git_blob_sha1": "7a1f9b504f0ac86ed5f853c7944b30cba01aa891"
-    },
-    {
-      "path": "DataSources/PluginRecords/Language/kr/TULL Ordinary Attack Magic.esp.json",
-      "bytes": 1063909,
-      "git_blob_sha1": "89870a7324eca16eb1a06c2ec747083081ada0a7"
-    },
-    {
-      "path": "DataSources/PluginRecords/TULL Ordinary Attack Magic - Stances Addon.esp.json",
-      "bytes": 28430,
-      "git_blob_sha1": "1d67fe51c1ea745ee7bfa9e12241314f5560426c"
-    },
-    {
-      "path": "DataSources/PluginRecords/TULL Ordinary Attack Magic.esp.json",
-      "bytes": 1059769,
-      "git_blob_sha1": "2fadcf1e5d3f6b6322a43d7c0af6de5e66789f9a"
-    },
-    {
-      "path": "DataSources/RUNTIME_ASSETS_MANIFEST.json",
-      "bytes": 229962,
-      "git_blob_sha1": "9408257abe6f87dc739cbbcec6f2336afb345e3c"
-    },
-    {
-      "path": "DataSources/TOAM.ini",
-      "bytes": 1634,
-      "git_blob_sha1": "49f712fcd29fa1bdd91217d44bd776340aa13801"
+      "git_blob_sha1": "1a6e5b848f867ec8b3866a0ea482f6c3e83f0e66",
+      "bytes": 4969
     },
     {
       "path": "DEPENDENCIES.lock.json",
-      "bytes": 325,
-      "git_blob_sha1": "7f3fb64b1487a96598609210ff50af31bf7bbdfa"
+      "git_blob_sha1": "1b9375568cb3ad4f7de7a1bc6f15ec7c6573fb59",
+      "bytes": 373
+    },
+    {
+      "path": "DataSources/Distribution/TOAM_Stances_CID.ini",
+      "git_blob_sha1": "eed415bf3c4789d6a875cf757c81350ea91c5650",
+      "bytes": 71238
+    },
+    {
+      "path": "DataSources/Distribution/TOAM_WorldDistribution_CID.ini",
+      "git_blob_sha1": "122f1ea5a70e2b61e90f87cfba364c5bef5e5f01",
+      "bytes": 68682
+    },
+    {
+      "path": "DataSources/FORM_MAP.json",
+      "git_blob_sha1": "1186a557a5911339133bbf136b34311f2defc109",
+      "bytes": 291389
+    },
+    {
+      "path": "DataSources/PluginRecords/Language/en/TULL Ordinary Attack Magic - Stances Addon.esp.json",
+      "git_blob_sha1": "b667fcd2844392c68b36269f9c1c4a54130e6010",
+      "bytes": 28442
+    },
+    {
+      "path": "DataSources/PluginRecords/Language/en/TULL Ordinary Attack Magic.esp.json",
+      "git_blob_sha1": "dc18f83e5649036235978562a6cdb37fb601729a",
+      "bytes": 1059781
+    },
+    {
+      "path": "DataSources/PluginRecords/Language/kr/TULL Ordinary Attack Magic - Stances Addon.esp.json",
+      "git_blob_sha1": "7a1f9b504f0ac86ed5f853c7944b30cba01aa891",
+      "bytes": 29502
+    },
+    {
+      "path": "DataSources/PluginRecords/Language/kr/TULL Ordinary Attack Magic.esp.json",
+      "git_blob_sha1": "89870a7324eca16eb1a06c2ec747083081ada0a7",
+      "bytes": 1063909
+    },
+    {
+      "path": "DataSources/PluginRecords/TULL Ordinary Attack Magic - Stances Addon.esp.json",
+      "git_blob_sha1": "1d67fe51c1ea745ee7bfa9e12241314f5560426c",
+      "bytes": 28430
+    },
+    {
+      "path": "DataSources/PluginRecords/TULL Ordinary Attack Magic.esp.json",
+      "git_blob_sha1": "2fadcf1e5d3f6b6322a43d7c0af6de5e66789f9a",
+      "bytes": 1059769
+    },
+    {
+      "path": "DataSources/RUNTIME_ASSETS_MANIFEST.json",
+      "git_blob_sha1": "9408257abe6f87dc739cbbcec6f2336afb345e3c",
+      "bytes": 229962
+    },
+    {
+      "path": "DataSources/TOAM.ini",
+      "git_blob_sha1": "49f712fcd29fa1bdd91217d44bd776340aa13801",
+      "bytes": 1634
     },
     {
       "path": "Docs/ASSET_ATTRIBUTION_AND_RIGHTS.md",
-      "bytes": 4206,
-      "git_blob_sha1": "00e567cfd5021598bf14ecbb62a85e25b9a22324"
+      "git_blob_sha1": "00e567cfd5021598bf14ecbb62a85e25b9a22324",
+      "bytes": 4206
     },
     {
       "path": "Docs/AUDIO_CATALOG.json",
-      "bytes": 24125,
-      "git_blob_sha1": "784b39240d11f8b3d3aa7bfa4e54a943c92b5fae"
+      "git_blob_sha1": "784b39240d11f8b3d3aa7bfa4e54a943c92b5fae",
+      "bytes": 24125
     },
     {
       "path": "Docs/AUDIO_CATALOG.md",
-      "bytes": 7462,
-      "git_blob_sha1": "c637a0121366cd18827236003f5596a6bea116d5"
+      "git_blob_sha1": "c637a0121366cd18827236003f5596a6bea116d5",
+      "bytes": 7462
     },
     {
       "path": "Docs/CIRCLE_MATERIAL_AUDIT.json",
-      "bytes": 191974,
-      "git_blob_sha1": "9c341ef2beba3761ea766e5de7bed2f0d1d12724"
+      "git_blob_sha1": "9c341ef2beba3761ea766e5de7bed2f0d1d12724",
+      "bytes": 191974
     },
     {
       "path": "Docs/CIRCLE_MATERIAL_AUDIT.md",
-      "bytes": 9366,
-      "git_blob_sha1": "7528efd5a640d3fdc2b7b2ae1ee92654e0137ff8"
+      "git_blob_sha1": "7528efd5a640d3fdc2b7b2ae1ee92654e0137ff8",
+      "bytes": 9366
     },
     {
       "path": "Docs/COLOR_PRESET_MAPPING.md",
-      "bytes": 3114,
-      "git_blob_sha1": "17b53c3c1006d4fb44abb8114101e3be77f6b287"
+      "git_blob_sha1": "17b53c3c1006d4fb44abb8114101e3be77f6b287",
+      "bytes": 3114
     },
     {
       "path": "Docs/CP031_IMPLEMENTATION_REPORT.md",
-      "bytes": 11216,
-      "git_blob_sha1": "1bcc2a656e2fa62e09af5b9e666432471e6799c0"
+      "git_blob_sha1": "1bcc2a656e2fa62e09af5b9e666432471e6799c0",
+      "bytes": 11216
     },
     {
       "path": "Docs/CP032_STAFF_CLOTH_REPORT.md",
-      "bytes": 7001,
-      "git_blob_sha1": "7d28467d5737a31b85856063cfe00b446bb4bf26"
+      "git_blob_sha1": "7d28467d5737a31b85856063cfe00b446bb4bf26",
+      "bytes": 7001
     },
     {
       "path": "Docs/CP033_ONE_BOOT_QA.md",
-      "bytes": 2264,
-      "git_blob_sha1": "72b9398953aee45d3c5819d5cc1b8128a0e188fd"
+      "git_blob_sha1": "72b9398953aee45d3c5819d5cc1b8128a0e188fd",
+      "bytes": 2264
     },
     {
       "path": "Docs/CP033_V101_IMPLEMENTATION_REPORT.md",
-      "bytes": 6891,
-      "git_blob_sha1": "01ab880166aa26165b874cfb3441cbed9cf1056e"
+      "git_blob_sha1": "01ab880166aa26165b874cfb3441cbed9cf1056e",
+      "bytes": 6891
     },
     {
       "path": "Docs/CP034_D3_RECAST_UI_TAROT_REPORT.md",
-      "bytes": 9381,
-      "git_blob_sha1": "abb9b90369cc7131c908e855dbdb8b5157002195"
+      "git_blob_sha1": "abb9b90369cc7131c908e855dbdb8b5157002195",
+      "bytes": 9381
     },
     {
       "path": "Docs/CP035_PUBLICATION_PLAN_FROM_SOURCE.md",
-      "bytes": 2887,
-      "git_blob_sha1": "119fab3254bb6c6b689604d5442ece6a87898340"
+      "git_blob_sha1": "119fab3254bb6c6b689604d5442ece6a87898340",
+      "bytes": 2887
     },
     {
       "path": "Docs/CP035_RELEASE_UPLOAD_MATRIX.md",
-      "bytes": 1429,
-      "git_blob_sha1": "5985c8777a4b0e7b87023dcfac06a53ca7902564"
+      "git_blob_sha1": "5985c8777a4b0e7b87023dcfac06a53ca7902564",
+      "bytes": 1429
     },
     {
       "path": "Docs/CP035_V103_STRESS_RELEASE_READINESS.md",
-      "bytes": 1978,
-      "git_blob_sha1": "70a09313246b59240b513af286c1cd91b90e68c9"
+      "git_blob_sha1": "70a09313246b59240b513af286c1cd91b90e68c9",
+      "bytes": 1978
     },
     {
       "path": "Docs/CREDITS.txt",
-      "bytes": 6522,
-      "git_blob_sha1": "3ee4f6586a9ed5e81f8da336354cbf41984e48c1"
+      "git_blob_sha1": "3ee4f6586a9ed5e81f8da336354cbf41984e48c1",
+      "bytes": 6522
     },
     {
       "path": "Docs/DAMAGE_SETTINGS.md",
-      "bytes": 1168,
-      "git_blob_sha1": "50f11efe30bd228f30a41b038a72677002fc928b"
+      "git_blob_sha1": "50f11efe30bd228f30a41b038a72677002fc928b",
+      "bytes": 1168
     },
     {
       "path": "Docs/DISTRIBUTION.json",
-      "bytes": 58148,
-      "git_blob_sha1": "8b474be815f9a8d0c0ad8e0b9e071b7b57bc65eb"
+      "git_blob_sha1": "8b474be815f9a8d0c0ad8e0b9e071b7b57bc65eb",
+      "bytes": 58148
     },
     {
       "path": "Docs/DISTRIBUTION.md",
-      "bytes": 1834,
-      "git_blob_sha1": "efcc633fbcaf38427b6b1698b1766c1993f44b05"
+      "git_blob_sha1": "efcc633fbcaf38427b6b1698b1766c1993f44b05",
+      "bytes": 1834
     },
     {
       "path": "Docs/GITHUB_PUBLICATION.md",
-      "bytes": 1383,
-      "git_blob_sha1": "4d7f7060a494c5d8b431f0165348a8aea7994af5"
+      "git_blob_sha1": "4d7f7060a494c5d8b431f0165348a8aea7994af5",
+      "bytes": 1383
     },
     {
       "path": "Docs/History_CP030/ARCANA_BALANCE.json",
-      "bytes": 3608,
-      "git_blob_sha1": "ff3075259e32ea79e1d000898231a7228463a534"
+      "git_blob_sha1": "ff3075259e32ea79e1d000898231a7228463a534",
+      "bytes": 3608
     },
     {
       "path": "Docs/History_CP030/BALANCE.md",
-      "bytes": 2179,
-      "git_blob_sha1": "743b95c9eebcbd8eb88dab7583ec41e808a4efc2"
+      "git_blob_sha1": "743b95c9eebcbd8eb88dab7583ec41e808a4efc2",
+      "bytes": 2179
     },
     {
       "path": "Docs/History_CP030/CP030_IMPLEMENTATION_REPORT.md",
-      "bytes": 17097,
-      "git_blob_sha1": "c8a7720092b2febf9e4edf71c884e8dd7fa76082"
+      "git_blob_sha1": "c8a7720092b2febf9e4edf71c884e8dd7fa76082",
+      "bytes": 17097
     },
     {
       "path": "Docs/History_CP030/CREDITS_AIR_COMBAT.md",
-      "bytes": 8178,
-      "git_blob_sha1": "7d0ab32023463bb7036e5cc8fcc7e1e6bd6e36ac"
+      "git_blob_sha1": "7d0ab32023463bb7036e5cc8fcc7e1e6bd6e36ac",
+      "bytes": 8178
     },
     {
       "path": "Docs/History_CP030/DAMAGE_SETTINGS.md",
-      "bytes": 2441,
-      "git_blob_sha1": "d061d2f2435720171b0a6f9ad8e8e5083d2d86a6"
+      "git_blob_sha1": "d061d2f2435720171b0a6f9ad8e8e5083d2d86a6",
+      "bytes": 2441
     },
     {
       "path": "Docs/History_CP030/DISTRIBUTION.json",
-      "bytes": 31619,
-      "git_blob_sha1": "ccb692363b04af03cf8af14ed6cdab1a29a8f5d9"
+      "git_blob_sha1": "ccb692363b04af03cf8af14ed6cdab1a29a8f5d9",
+      "bytes": 31619
     },
     {
       "path": "Docs/History_CP030/DISTRIBUTION.md",
-      "bytes": 3868,
-      "git_blob_sha1": "e1c33cb8aec1556513c0cbb35e58c185d32cdf9a"
+      "git_blob_sha1": "e1c33cb8aec1556513c0cbb35e58c185d32cdf9a",
+      "bytes": 3868
     },
     {
       "path": "Docs/History_CP030/INSTALL_CURRENT.md",
-      "bytes": 3590,
-      "git_blob_sha1": "8e82eb456b48217f3c82e59bccc34087d90be3c4"
+      "git_blob_sha1": "8e82eb456b48217f3c82e59bccc34087d90be3c4",
+      "bytes": 3590
     },
     {
       "path": "Docs/History_CP030/NEXUS_RELEASE_GUIDE.md",
-      "bytes": 9815,
-      "git_blob_sha1": "abb76f8adff769e6db2c88ea15f65fc999679ea5"
+      "git_blob_sha1": "abb76f8adff769e6db2c88ea15f65fc999679ea5",
+      "bytes": 9815
     },
     {
       "path": "Docs/History_CP030/README_EN.md",
-      "bytes": 3265,
-      "git_blob_sha1": "9a6541e005c4c89d141886820ebada7d02ba06ae"
+      "git_blob_sha1": "9a6541e005c4c89d141886820ebada7d02ba06ae",
+      "bytes": 3265
     },
     {
       "path": "Docs/History_CP030/README_KR.md",
-      "bytes": 3338,
-      "git_blob_sha1": "8af6d8590a06d765675954b973295aa087590e2c"
+      "git_blob_sha1": "8af6d8590a06d765675954b973295aa087590e2c",
+      "bytes": 3338
     },
     {
       "path": "Docs/History_CP030/RELEASE_NOTES.md",
-      "bytes": 2121,
-      "git_blob_sha1": "17cdf17b2622498b17f33c2b0beceac4a58ef7ac"
+      "git_blob_sha1": "17cdf17b2622498b17f33c2b0beceac4a58ef7ac",
+      "bytes": 2121
     },
     {
       "path": "Docs/History_CP030/RUNTIME_COMPATIBILITY.md",
-      "bytes": 1891,
-      "git_blob_sha1": "ac1e7999f42c01562d19c5226dd5b0a3e3d6d417"
+      "git_blob_sha1": "ac1e7999f42c01562d19c5226dd5b0a3e3d6d417",
+      "bytes": 1891
     },
     {
       "path": "Docs/History_CP030/TECHNICAL_REPORT.md",
-      "bytes": 3493,
-      "git_blob_sha1": "ae1f2de3a133c8defd0697da2e25dd4df74f9a6e"
+      "git_blob_sha1": "ae1f2de3a133c8defd0697da2e25dd4df74f9a6e",
+      "bytes": 3493
     },
     {
       "path": "Docs/NEXUS_DESCRIPTION_EN.md",
-      "bytes": 11292,
-      "git_blob_sha1": "d29dfd5954b33b5d177187d4c67d328b0ac68d01"
+      "git_blob_sha1": "d29dfd5954b33b5d177187d4c67d328b0ac68d01",
+      "bytes": 11292
     },
     {
       "path": "Docs/NEXUS_DESCRIPTION_KR.md",
-      "bytes": 8975,
-      "git_blob_sha1": "11d5291519921752c87de51f1f63c8773a5b659f"
+      "git_blob_sha1": "11d5291519921752c87de51f1f63c8773a5b659f",
+      "bytes": 8975
     },
     {
       "path": "Docs/PLUGIN_DESCRIPTION_AUDIT.json",
-      "bytes": 2464,
-      "git_blob_sha1": "bbbdaea0d3ceecacb002126eb71c53daad0823cf"
+      "git_blob_sha1": "bbbdaea0d3ceecacb002126eb71c53daad0823cf",
+      "bytes": 2464
     },
     {
       "path": "Docs/PRESENTATION_SETTINGS_EN_KR.md",
-      "bytes": 4028,
-      "git_blob_sha1": "e2e82d1afc0074a5c08b492fa0d1f805363c4b03"
-    },
-    {
-      "path": "Docs/README_Stances.txt",
-      "bytes": 721,
-      "git_blob_sha1": "4892918dfc3bd46f7f2077804daed064e4652ac1"
+      "git_blob_sha1": "e2e82d1afc0074a5c08b492fa0d1f805363c4b03",
+      "bytes": 4028
     },
     {
       "path": "Docs/README.md",
-      "bytes": 410,
-      "git_blob_sha1": "204b213592b161432e40e97706796fec4096c2e5"
+      "git_blob_sha1": "204b213592b161432e40e97706796fec4096c2e5",
+      "bytes": 410
     },
     {
       "path": "Docs/README.txt",
-      "bytes": 3687,
-      "git_blob_sha1": "d9873acd0a84b80463dc45660dc06944a21fb442"
+      "git_blob_sha1": "d9873acd0a84b80463dc45660dc06944a21fb442",
+      "bytes": 3687
+    },
+    {
+      "path": "Docs/README_Stances.txt",
+      "git_blob_sha1": "4892918dfc3bd46f7f2077804daed064e4652ac1",
+      "bytes": 721
     },
     {
       "path": "Docs/RELEASE_NOTES_1.0.5.md",
-      "bytes": 3378,
-      "git_blob_sha1": "5aaf9269529e47e0d99142f356b86b168b341a5f"
+      "git_blob_sha1": "5aaf9269529e47e0d99142f356b86b168b341a5f",
+      "bytes": 3378
     },
     {
       "path": "Docs/RELEASE_POLICY_CP038.md",
-      "bytes": 1943,
-      "git_blob_sha1": "9efc144fdc63b905e01e0fffe3e3466dbfcbfb9a"
+      "git_blob_sha1": "9efc144fdc63b905e01e0fffe3e3466dbfcbfb9a",
+      "bytes": 1943
     },
     {
       "path": "Docs/SHIPPED_HKX_SHA256.csv",
-      "bytes": 180091,
-      "git_blob_sha1": "4575abfabacfcf6fcb6b2894c79a4c082c5c6751"
+      "git_blob_sha1": "4575abfabacfcf6fcb6b2894c79a4c082c5c6751",
+      "bytes": 180091
     },
     {
       "path": "Docs/TAROT_NAME_MAPPING.json",
-      "bytes": 58082,
-      "git_blob_sha1": "c98e681c85f0b511e5d7451981e6ff1f3d560fe7"
+      "git_blob_sha1": "c98e681c85f0b511e5d7451981e6ff1f3d560fe7",
+      "bytes": 58082
     },
     {
       "path": "Docs/THIRD_PARTY_NOTICES.md",
-      "bytes": 2568,
-      "git_blob_sha1": "c68d3e3d831caaa1544206ade1bb4f8f972f1703"
+      "git_blob_sha1": "c68d3e3d831caaa1544206ade1bb4f8f972f1703",
+      "bytes": 2568
     },
     {
       "path": "Docs/TOAM_v1.0.3_Nexus_Description_EN_KR_BBCode.txt",
-      "bytes": 21572,
-      "git_blob_sha1": "c4295f585ed5e9c025fc7e43397924bacaf32091"
+      "git_blob_sha1": "c4295f585ed5e9c025fc7e43397924bacaf32091",
+      "bytes": 21572
     },
     {
       "path": "Docs/TOAM_v1.0.3_Nexus_Description_EN_KR_Plain.txt",
-      "bytes": 20186,
-      "git_blob_sha1": "e12f97e18d5b809736c3c18485ca254e3cc6247b"
+      "git_blob_sha1": "e12f97e18d5b809736c3c18485ca254e3cc6247b",
+      "bytes": 20186
     },
     {
       "path": "LICENSE",
-      "bytes": 1061,
-      "git_blob_sha1": "0de68736dcfe137b75fc8c585e3a2edfbcaa7d59"
+      "git_blob_sha1": "0de68736dcfe137b75fc8c585e3a2edfbcaa7d59",
+      "bytes": 1061
     },
     {
       "path": "LICENSE_SCOPE.md",
-      "bytes": 1659,
-      "git_blob_sha1": "fd4540966803043ef7d4ec3d8fd90d288b4c04c2"
+      "git_blob_sha1": "fd4540966803043ef7d4ec3d8fd90d288b4c04c2",
+      "bytes": 1659
     },
     {
       "path": "LICENSING.md",
-      "bytes": 1239,
-      "git_blob_sha1": "feb5c5b20d04984a50b1d11e8993badc3d76285f"
+      "git_blob_sha1": "feb5c5b20d04984a50b1d11e8993badc3d76285f",
+      "bytes": 1239
     },
     {
       "path": "PUBLICATION_PLAN.md",
-      "bytes": 2731,
-      "git_blob_sha1": "c7bdb23a0c793ad8ee2d817a8bbf35c08e2b13ab"
+      "git_blob_sha1": "c7bdb23a0c793ad8ee2d817a8bbf35c08e2b13ab",
+      "bytes": 2731
     },
     {
       "path": "QA/007_ONE_BOOT_QA_CHECKLIST.md",
-      "bytes": 33332,
-      "git_blob_sha1": "27b896349706ee565932e9bb602a2823be7b1751"
+      "git_blob_sha1": "27b896349706ee565932e9bb602a2823be7b1751",
+      "bytes": 33332
     },
     {
       "path": "README.md",
-      "bytes": 3326,
-      "git_blob_sha1": "d6f345c17a5b6f3b9ecf72ec6ae2030c585d97a9"
+      "git_blob_sha1": "7ddf1587e7f8f1d08d21d4198fbc68cb668e1ed7",
+      "bytes": 3783
+    },
+    {
+      "path": "Recovery/CommonLibSSE.cmake",
+      "git_blob_sha1": "d8e12afdc3295ffa0631e593dd9415ec00307a76",
+      "bytes": 8751
+    },
+    {
+      "path": "Recovery/RE/Skyrim.h",
+      "git_blob_sha1": "daa2361d6e9f0ca5e798119419aa606d496689fe",
+      "bytes": 96
+    },
+    {
+      "path": "Recovery/README.md",
+      "git_blob_sha1": "17b8e909f53c3a993e862c2a594a7d4fe5821530",
+      "bytes": 1587
+    },
+    {
+      "path": "Recovery/REL/Relocation.h",
+      "git_blob_sha1": "a2cbb46f9e9ba3ddbc42679f88e73b8853eef85c",
+      "bytes": 297
+    },
+    {
+      "path": "Recovery/SDK-source.zip",
+      "git_blob_sha1": "c2f2ecd9d9d76f9e3f0b7fc541c2f8bff39a11f6",
+      "bytes": 2782777
+    },
+    {
+      "path": "Recovery/SDK.cmake",
+      "git_blob_sha1": "ccd020752f2f697c40a030db2a6c948893dc3608",
+      "bytes": 2010
+    },
+    {
+      "path": "Recovery/adapter_test.cpp",
+      "git_blob_sha1": "5a84a02ce1470ea30cf92cbbdf939a703639ed7c",
+      "bytes": 510
+    },
+    {
+      "path": "Recovery/flight_boundary_test.cpp",
+      "git_blob_sha1": "2f4da89b526fedff3739b5d1fba529ae97497f5e",
+      "bytes": 263
+    },
+    {
+      "path": "Recovery/manifest.json",
+      "git_blob_sha1": "432681d6ecf0e056570ca8ee7eb195c16b3b1af2",
+      "bytes": 163636
+    },
+    {
+      "path": "Recovery/presentation_policy.cpp",
+      "git_blob_sha1": "e72eeccf8e2f438f844174c105e5d2e98b36aee8",
+      "bytes": 2328
+    },
+    {
+      "path": "Recovery/repack.py",
+      "git_blob_sha1": "8b3398b5835ebd8d88c4f30bc8bf4e39e3b736a9",
+      "bytes": 2056
     },
     {
       "path": "Research/LICENSE-RESEARCH.md",
-      "bytes": 752,
-      "git_blob_sha1": "8a5465e4a611e833131fea166e5a528bf35eebb1"
+      "git_blob_sha1": "8a5465e4a611e833131fea166e5a528bf35eebb1",
+      "bytes": 752
     },
     {
       "path": "Research/RESEARCH_SOURCE_INDEX.csv",
-      "bytes": 80609,
-      "git_blob_sha1": "3a82cb95cd5e0f6f35fa1f861109f26f3695530c"
+      "git_blob_sha1": "3a82cb95cd5e0f6f35fa1f861109f26f3695530c",
+      "bytes": 80609
     },
     {
       "path": "Research/TOAM_RESEARCH_COMPENDIUM.md",
-      "bytes": 383720,
-      "git_blob_sha1": "13c33e0e2b4a6c8fb9467c9ad8fab1ec1194dbc4"
-    },
-    {
-      "path": "src/Arcana/ArsenalFeatures.inl",
-      "bytes": 8660,
-      "git_blob_sha1": "06f8faf1bc66aaf84cfdb41e04a3ec2f6e90e95d",
-      "sha256": "44987985E1B3540F3EA4F2270D8351FDFBAD4954F772AF03D9A74E81E73B7160"
-    },
-    {
-      "path": "src/Arcana/AudioPresentation.inl",
-      "bytes": 1420,
-      "git_blob_sha1": "c8d226162bcfd9e0e4f162187308f74b67dc5f48"
-    },
-    {
-      "path": "src/Arcana/Balance.inl",
-      "bytes": 5233,
-      "git_blob_sha1": "ee58bd737a813bd72286556efe9fb6b578f25ec6"
-    },
-    {
-      "path": "src/Arcana/BeamPresentation.inl",
-      "bytes": 8281,
-      "git_blob_sha1": "fc1e53fd8e80ecb3dfa9ba6b5bd579edbedd51c5"
-    },
-    {
-      "path": "src/Arcana/BurstPresentation.inl",
-      "bytes": 3866,
-      "git_blob_sha1": "b0ad737c92a535c9e4f3507aaa23adf1de31180b"
-    },
-    {
-      "path": "src/Arcana/Casting.inl",
-      "bytes": 15437,
-      "git_blob_sha1": "c6050e1c8e07f3980c99944445e93d35c821cb58"
-    },
-    {
-      "path": "src/Arcana/CirclePresentation.inl",
-      "bytes": 5868,
-      "git_blob_sha1": "ae10359842d9cfb3839a858909a547746d045a4c"
-    },
-    {
-      "path": "src/Arcana/Design.h",
-      "bytes": 13184,
-      "git_blob_sha1": "5700b7ad216e3ff0676d2bcacdd31c5898a00a69"
-    },
-    {
-      "path": "src/Arcana/Flight.inl",
-      "bytes": 16886,
-      "git_blob_sha1": "fbf64b50112695df8527be2d21c08481b9f073fd"
-    },
-    {
-      "path": "src/Arcana/FlightCombat.inl",
-      "bytes": 7975,
-      "git_blob_sha1": "28f636540b1fb7a74e367108cc642c256eaae0e4"
-    },
-    {
-      "path": "src/Arcana/FlightCombatPolicy.h",
-      "bytes": 2836,
-      "git_blob_sha1": "777702603e19cc68007ba57874f398c4b56c3f52"
-    },
-    {
-      "path": "src/Arcana/FlightLegPoseData.h",
-      "bytes": 60354,
-      "git_blob_sha1": "9965124f5a9a085da6a5d005a1771546ab0b6fc7"
-    },
-    {
-      "path": "src/Arcana/FlightPolicy.h",
-      "bytes": 1851,
-      "git_blob_sha1": "c457bae9ecaaa27bddb0c8bd1a9dccd0ce920a2c"
-    },
-    {
-      "path": "src/Arcana/GunFlight.inl",
-      "bytes": 10983,
-      "git_blob_sha1": "750e2f92be038488fd72325e7e183fe159c854fa"
-    },
-    {
-      "path": "src/Arcana/HandUpdate.inl",
-      "bytes": 7096,
-      "git_blob_sha1": "d93822246e07ec2ebb036d40b995d0aef0cd8a83"
-    },
-    {
-      "path": "src/Arcana/IntegratedFormMap.h",
-      "bytes": 14462,
-      "git_blob_sha1": "7b94cce8895be45cf1290b44b789ec45e6f50118"
-    },
-    {
-      "path": "src/Arcana/Integration.h",
-      "bytes": 1821,
-      "git_blob_sha1": "57317e7e9161c01e0ba17ec38a09305adf5ab03b",
-      "sha256": "289AD7F9D24B876C3AF00218A187AEFFFAE9CD9D727753A29BB61827A1FB4908"
-    },
-    {
-      "path": "src/Arcana/LayoutData.h",
-      "bytes": 1808,
-      "git_blob_sha1": "6fb18310f9bd99d2ba43f62f90a43de0ad1f8d95"
-    },
-    {
-      "path": "src/Arcana/ParryPolicy.h",
-      "bytes": 557,
-      "git_blob_sha1": "044b28f505111d8b25dcc4c83588d0dce8fca4dc"
-    },
-    {
-      "path": "src/Arcana/PlacementPolicy.h",
-      "bytes": 1595,
-      "git_blob_sha1": "e2ab189dc83e31033c3a71788984a58749bdc504"
-    },
-    {
-      "path": "src/Arcana/Plugin.cpp",
-      "bytes": 14010,
-      "git_blob_sha1": "bc6adb4efcc65f51cb657b6c38b36aadad264de0",
-      "sha256": "59F8ED5900CD125D8E34493CBC0E132F7C6E11CEC3C3EA5DD63C5BFDDC17DC58"
-    },
-    {
-      "path": "src/Arcana/Rain.inl",
-      "bytes": 5936,
-      "git_blob_sha1": "b35eb490422549eee374fcfcf60967f48343d05a"
-    },
-    {
-      "path": "src/Arcana/RainImpact.inl",
-      "bytes": 9509,
-      "git_blob_sha1": "ff7ea4b3fc638ef90d4272618ce30143e1734191"
-    },
-    {
-      "path": "src/Arcana/RainMuzzles.inl",
-      "bytes": 3103,
-      "git_blob_sha1": "d6236f128cd11887a8d0876dec156fde8ae5eac8"
-    },
-    {
-      "path": "src/Arcana/RainTimeline.h",
-      "bytes": 2162,
-      "git_blob_sha1": "fdea345d024a2fd9f0aaafae7abf00b785de944b"
-    },
-    {
-      "path": "src/Arcana/Sentry.inl",
-      "bytes": 5810,
-      "git_blob_sha1": "4a2d64dd6a71350fd38f394edba40e2ea3cffb30"
-    },
-    {
-      "path": "src/Arcana/SentryPolicy.h",
-      "bytes": 1259,
-      "git_blob_sha1": "96def906736201a85c606bfd923dc0f99b336316"
-    },
-    {
-      "path": "src/Arcana/SolarFlight.inl",
-      "bytes": 4855,
-      "git_blob_sha1": "248e8a5207550a70c425b4d2021433ecd841709a"
-    },
-    {
-      "path": "src/Arcana/SOURCE_PROVENANCE.md",
-      "bytes": 3443,
-      "git_blob_sha1": "7f965865624ce489de898b4ccdc6d14ae29320b8"
-    },
-    {
-      "path": "src/Arcana/Tracking.inl",
-      "bytes": 3216,
-      "git_blob_sha1": "1881c23dd7918418d1b54d187aee00e154fa88ca"
-    },
-    {
-      "path": "src/Arcana/WorldFormationData.h",
-      "bytes": 1230,
-      "git_blob_sha1": "2c8dab99202cb7df080704b29380334b744c2d16"
-    },
-    {
-      "path": "src/Arcana/WorldUpdate.inl",
-      "bytes": 2496,
-      "git_blob_sha1": "97d1ecff37c03a74c65a2c2f6b63eae8fc3bdb6c"
-    },
-    {
-      "path": "src/Audio/AudioPolicy.h",
-      "bytes": 465,
-      "git_blob_sha1": "822e015541a77ef8509241ae449954c15c8c8bc9"
-    },
-    {
-      "path": "src/Audio/SpellAudio.cpp",
-      "bytes": 12017,
-      "git_blob_sha1": "7e175f605075547cc24769f357cea61eaf849aea",
-      "sha256": "00D66AE5E8490364031D0C7C40D945F7F5E314DB5B4A78EB2F90CBCE2B7C117A"
-    },
-    {
-      "path": "src/Audio/SpellAudio.h",
-      "bytes": 489,
-      "git_blob_sha1": "2239c96c8c5c050e41127b9bf976a9b362541478"
-    },
-    {
-      "path": "src/Charge/ChargeProfile.cpp",
-      "bytes": 2578,
-      "git_blob_sha1": "ddf2165a969f8a4e8f4accd04cbe7aa2edcdec37"
-    },
-    {
-      "path": "src/Charge/ChargeProfile.h",
-      "bytes": 958,
-      "git_blob_sha1": "84e756a3e9dc725434c66c3a477c7613ec6bae4b"
-    },
-    {
-      "path": "src/Charge/ChargeRuntime.cpp",
-      "bytes": 40189,
-      "git_blob_sha1": "f8003f1ead31dd66daf758c517a5f49a48fba262"
-    },
-    {
-      "path": "src/Charge/ChargeRuntime.h",
-      "bytes": 294,
-      "git_blob_sha1": "7b6745f51e5e015578b9a4d4fc7af14279b9a5c0"
-    },
-    {
-      "path": "src/Charge/ChargeSession.cpp",
-      "bytes": 5517,
-      "git_blob_sha1": "927db635e1a8148e67d8e65c56b4325e9ca37e3c"
-    },
-    {
-      "path": "src/Charge/ChargeSession.h",
-      "bytes": 1876,
-      "git_blob_sha1": "8552d740e3d8160671c4f217c75ebca8b1cc7bdd"
-    },
-    {
-      "path": "src/Charge/MagickaChargeArbiter.cpp",
-      "bytes": 2350,
-      "git_blob_sha1": "4d69fc06b80628e9d9d5513376dd1df3276976dd"
-    },
-    {
-      "path": "src/Charge/MagickaChargeArbiter.h",
-      "bytes": 6724,
-      "git_blob_sha1": "9820f13afbe7f39fc0a70774c1615e6ae3040bd6"
-    },
-    {
-      "path": "src/Combat/ActorBounds.cpp",
-      "bytes": 2351,
-      "git_blob_sha1": "21a088c45ad9035bed921dbf532eb8f92cc61e49"
-    },
-    {
-      "path": "src/Combat/ActorBounds.h",
-      "bytes": 575,
-      "git_blob_sha1": "d17e71750086263029457f90f9b264859464396b"
-    },
-    {
-      "path": "src/Combat/BeamCollision.cpp",
-      "bytes": 22912,
-      "git_blob_sha1": "886535ade1d66c027e2c6c9b0138e26acc3e62ed"
-    },
-    {
-      "path": "src/Combat/BeamCollision.h",
-      "bytes": 2773,
-      "git_blob_sha1": "629f0e717f66a04a3d6349f89ce01c4a509ba802"
-    },
-    {
-      "path": "src/Combat/FixedDamage.cpp",
-      "bytes": 1297,
-      "git_blob_sha1": "3f67811d30da376c5d688e9cb86eef7fe8088517",
-      "sha256": "D58537B1CF309B877B7DF8F09772E9D9D435F575C500023DBF4A8C0E6E0B6A39"
-    },
-    {
-      "path": "src/Combat/FixedDamage.h",
-      "bytes": 264,
-      "git_blob_sha1": "f3f06ca12538e6cd98f6313806bb881d2c34ffe8"
-    },
-    {
-      "path": "src/Combat/TargetFormation.cpp",
-      "bytes": 17168,
-      "git_blob_sha1": "620b10fd1abea416ce973a24043b3971c197665d"
-    },
-    {
-      "path": "src/Combat/TargetFormation.h",
-      "bytes": 2358,
-      "git_blob_sha1": "8e4366aac18f0c226ec0700a131b467ff167fa78"
-    },
-    {
-      "path": "src/Combat/TriggerFirewall.h",
-      "bytes": 1848,
-      "git_blob_sha1": "7bf56600f193e9006b9960e7eff97222ef5be742"
-    },
-    {
-      "path": "src/Combat/WeaponHitSource.cpp",
-      "bytes": 5118,
-      "git_blob_sha1": "ea2af34e8eb90f4924010fb795d3fee00ab63e2b",
-      "sha256": "4B8DB1D3A792CA4B994030DFEDC72126645E6D9F4907C2C328912D41BD6732D7"
-    },
-    {
-      "path": "src/Combat/WeaponHitSource.h",
-      "bytes": 520,
-      "git_blob_sha1": "19b82b59f9ecc3ff87cf8066e1384cd5bf67a86b",
-      "sha256": "9C59D0015BE6D8B083B02285FB08BF20FE561F5D134172EE4E56E5F9A71BD911"
-    },
-    {
-      "path": "src/Core/DamagePolicy.h",
-      "bytes": 842,
-      "git_blob_sha1": "9f875b783181c1818ff4bab02874dd2995347bae"
-    },
-    {
-      "path": "src/Core/DamageSettings.cpp",
-      "bytes": 13336,
-      "git_blob_sha1": "3f711376b107ed20a8b9fde465079d2869fa03db"
-    },
-    {
-      "path": "src/Core/DamageSettings.h",
-      "bytes": 358,
-      "git_blob_sha1": "76b2b4a951ece8775f64052c06aa491822d27a9a"
-    },
-    {
-      "path": "src/Core/DataCache.cpp",
-      "bytes": 2460,
-      "git_blob_sha1": "7cc765ca22fa40d0aa35636dc8d94a600b62ff77"
-    },
-    {
-      "path": "src/Core/DataCache.h",
-      "bytes": 646,
-      "git_blob_sha1": "2f57f08d48f78da42b679061f842a46c9b086368"
-    },
-    {
-      "path": "src/Core/ExclusiveCast.h",
-      "bytes": 942,
-      "git_blob_sha1": "eaa56389bad395ebe702738e397e34eda0440531"
-    },
-    {
-      "path": "src/Core/FlightMenuPolicy.h",
-      "bytes": 877,
-      "git_blob_sha1": "feae139097210c667f9d0b813408f4e0f9d11017"
-    },
-    {
-      "path": "src/Core/MagickaTransaction.cpp",
-      "bytes": 1057,
-      "git_blob_sha1": "2ac7acda1ca310e6331675847a6de27445b543f8"
-    },
-    {
-      "path": "src/Core/MagickaTransaction.h",
-      "bytes": 319,
-      "git_blob_sha1": "56f05b0c1db699924134c51d71baabe4f978c5ad"
-    },
-    {
-      "path": "src/Core/PresentationMenu.inl",
-      "bytes": 11805,
-      "git_blob_sha1": "f9607be42f94a20138c90e71ebc4b26230e5fcd7"
-    },
-    {
-      "path": "src/Core/PresentationPolicy.h",
-      "bytes": 7779,
-      "git_blob_sha1": "0fd811b6e41ce26bfd5259812b996f573c9e0225"
-    },
-    {
-      "path": "src/Core/PresentationSettings.cpp",
-      "bytes": 5987,
-      "git_blob_sha1": "26bb2f794e199caf1a059925fde4ad962c383a97"
-    },
-    {
-      "path": "src/Core/PresentationSettings.h",
-      "bytes": 479,
-      "git_blob_sha1": "0bd97f83afa5472cecd477c166f31df5fd1fb1f7"
-    },
-    {
-      "path": "src/Core/Runtime.cpp",
-      "bytes": 4790,
-      "git_blob_sha1": "b99d069727c69a52ff93a36f99ab38e1dc0b7da0"
-    },
-    {
-      "path": "src/Core/Runtime.h",
-      "bytes": 378,
-      "git_blob_sha1": "557172b5cccddc55af16b4d389df484a0636d6aa"
-    },
-    {
-      "path": "src/Core/RuntimeSupport.h",
-      "bytes": 573,
-      "git_blob_sha1": "1d5017b9200adc17e21564ffcb113f6ade9cc45e",
-      "sha256": "F9FE95B73822D99B3403D87CC96292743FC8ADDB169DD6E4FEC3E3FDEC18577C"
-    },
-    {
-      "path": "src/PCH.h",
-      "bytes": 382,
-      "git_blob_sha1": "5ecc6363ad69266ba19da100e93b7b2442fde0c2"
-    },
-    {
-      "path": "src/Plugin.cpp",
-      "bytes": 4506,
-      "git_blob_sha1": "a43749a0a8c2613278400edf68ba3a2378329c4d",
-      "sha256": "8B5A3DAAE5191B291130CC12DDDCFD1496AA1958B5A17ABCC288832E9F8ACA9C"
-    },
-    {
-      "path": "src/Spells/ArcanaLimiterRuntime.cpp",
-      "bytes": 4867,
-      "git_blob_sha1": "20ce8736edd6350694b9be282d2a740e4647f100"
-    },
-    {
-      "path": "src/Spells/ArcanaLimiterRuntime.h",
-      "bytes": 381,
-      "git_blob_sha1": "75fa37c54eb51c7b0f5a34560ef6d38727048118"
-    },
-    {
-      "path": "src/Spells/JudgementProfile.cpp",
-      "bytes": 5226,
-      "git_blob_sha1": "6d38b4f763b4015998a03b32223132b4e51a736b"
-    },
-    {
-      "path": "src/Spells/JudgementProfile.h",
-      "bytes": 2707,
-      "git_blob_sha1": "9b9bb05aa18fc1ddd50e4a84347c3beebf1a55d8"
-    },
-    {
-      "path": "src/Spells/JudgementRuntime.cpp",
-      "bytes": 66026,
-      "git_blob_sha1": "eed1626ec2457aa9a8409ca288a3a778af55847b"
-    },
-    {
-      "path": "src/Spells/JudgementRuntime.h",
-      "bytes": 7094,
-      "git_blob_sha1": "0ff314af5717be0f6e4e7f08778f53192054bd3e"
-    },
-    {
-      "path": "src/Spells/MagicianChargeVisual.cpp",
-      "bytes": 16558,
-      "git_blob_sha1": "02ce6c501846c737daaccfd7fae6278b89f12a24"
-    },
-    {
-      "path": "src/Spells/MagicianChargeVisual.h",
-      "bytes": 2932,
-      "git_blob_sha1": "1913782f772918cba62b070f5e424595d79c292a"
-    },
-    {
-      "path": "src/Spells/MagicianProfile.cpp",
-      "bytes": 10615,
-      "git_blob_sha1": "5d54621e27a6171de1796463e230749d08b47d45"
-    },
-    {
-      "path": "src/Spells/MagicianProfile.h",
-      "bytes": 1153,
-      "git_blob_sha1": "f9d79a58d8c3c206608ead9062cb2a514b1d4f77"
-    },
-    {
-      "path": "src/Spells/MagicianRuntime.cpp",
-      "bytes": 31402,
-      "git_blob_sha1": "353e520b812159f79651c30be9b04c8ebed35504"
-    },
-    {
-      "path": "src/Spells/MagicianRuntime.h",
-      "bytes": 1037,
-      "git_blob_sha1": "85d1c4e46622af09fa2de956229cdc9df2b57be2"
-    },
-    {
-      "path": "src/Spells/TemperanceRuntime.cpp",
-      "bytes": 57625,
-      "git_blob_sha1": "2e2882511310f04d337e3636dfdb82cbff6c157e"
-    },
-    {
-      "path": "src/Spells/TemperanceRuntime.h",
-      "bytes": 350,
-      "git_blob_sha1": "e26fdc41b4b99d5a28769d066614c000ef094124"
-    },
-    {
-      "path": "src/Spells/WorldFormation.cpp",
-      "bytes": 1488,
-      "git_blob_sha1": "ecb5ac88f3c63ec9ccb4c9b6d97df148a5c54946"
-    },
-    {
-      "path": "src/Spells/WorldFormation.h",
-      "bytes": 786,
-      "git_blob_sha1": "59775ec3f01dcd71ba730da0c3238535f10ed806"
-    },
-    {
-      "path": "src/Spells/WorldFormationData.h",
-      "bytes": 1247,
-      "git_blob_sha1": "03018d7e3707a5a20025043a81ebbdb0e8479c9e"
-    },
-    {
-      "path": "src/Spells/WorldProfile.cpp",
-      "bytes": 1555,
-      "git_blob_sha1": "77bbc15f10632f2686bc8125c10049926d606afb"
-    },
-    {
-      "path": "src/Spells/WorldProfile.h",
-      "bytes": 1093,
-      "git_blob_sha1": "7c878c6964430b6a99d2dd061e0389f212cd0d88"
-    },
-    {
-      "path": "src/Spells/WorldRuntime.cpp",
-      "bytes": 55285,
-      "git_blob_sha1": "ffd2c19c8a4c3d5574ff14583fec57d9c5720446"
-    },
-    {
-      "path": "src/Spells/WorldRuntime.h",
-      "bytes": 1300,
-      "git_blob_sha1": "a6ff0052643391b92c661f013b0f9d51e50756c9"
-    },
-    {
-      "path": "src/VFX/AssetCatalog.cpp",
-      "bytes": 4652,
-      "git_blob_sha1": "f6ce6143966be317f32ef38f5f082793cebf1cfc"
-    },
-    {
-      "path": "src/VFX/AssetCatalog.h",
-      "bytes": 885,
-      "git_blob_sha1": "71bc726199e1fb6b45e11228bb182e3278af6113"
-    },
-    {
-      "path": "src/VFX/BeamRenderer.cpp",
-      "bytes": 14759,
-      "git_blob_sha1": "8ba92b8564c8cd8756c3ce4018b20bb93db84d3f"
-    },
-    {
-      "path": "src/VFX/BeamRenderer.h",
-      "bytes": 3076,
-      "git_blob_sha1": "895a60dd0c4137aed81e23e620a660118be2b772"
-    },
-    {
-      "path": "src/VFX/Choreography.cpp",
-      "bytes": 16894,
-      "git_blob_sha1": "96d4110735b99d43eaf08c1a9cd4622fa4b9bc3f"
-    },
-    {
-      "path": "src/VFX/Choreography.h",
-      "bytes": 2789,
-      "git_blob_sha1": "1c9afa00216bdefcc5530056a5273d0b556a8ed3"
-    },
-    {
-      "path": "src/VFX/CircleMotion.h",
-      "bytes": 867,
-      "git_blob_sha1": "0911de05b31f73d7283c5be83650905c17b556eb"
-    },
-    {
-      "path": "src/VFX/CircleOwnershipPolicy.h",
-      "bytes": 483,
-      "git_blob_sha1": "9a04efb2ef573b1f6f38a0a041b408366d4b8b90"
-    },
-    {
-      "path": "src/VFX/CircleRenderer.cpp",
-      "bytes": 3052,
-      "git_blob_sha1": "691efdf96780f2c49efbd1158cfc8b444a067b68"
-    },
-    {
-      "path": "src/VFX/CircleRenderer.h",
-      "bytes": 2994,
-      "git_blob_sha1": "dde206c54be650bb4f11a1c83903fed038c8c253"
-    },
-    {
-      "path": "src/VFX/CircleTint.cpp",
-      "bytes": 14071,
-      "git_blob_sha1": "21c50d624ffc10db937e07052dde80b5e5558f00",
-      "sha256": "64878B17CC854FF1BD1718B50A7D2BECB7F53CC18297883F0A1632A2E33E3119"
-    },
-    {
-      "path": "src/VFX/CircleTint.h",
-      "bytes": 523,
-      "git_blob_sha1": "9aa59e4677473abf48cd9870109921f8e9d172a0"
-    },
-    {
-      "path": "src/VFX/EngineCircle.cpp",
-      "bytes": 11882,
-      "git_blob_sha1": "258758356b9781afccb80a34894c464e3f05662c"
-    },
-    {
-      "path": "src/VFX/EngineCircle.h",
-      "bytes": 767,
-      "git_blob_sha1": "75b9526030147efd7a0f753acd9c2ecbda0ae1c6"
-    },
-    {
-      "path": "src/VFX/PresentationMath.h",
-      "bytes": 612,
-      "git_blob_sha1": "fa952cc52365947c4d3a7d2847a01e1ca507368e"
-    },
-    {
-      "path": "src/VFX/TransientVFXManager.cpp",
-      "bytes": 60759,
-      "git_blob_sha1": "99ddaf512cc783491bac711b1482bb23a56a9f25",
-      "sha256": "CC86A683C26BFD7507AAD9C6193C8E6C34225E5B6134E6A449DA00D77EF3DB2A"
-    },
-    {
-      "path": "src/VFX/TransientVFXManager.h",
-      "bytes": 4774,
-      "git_blob_sha1": "38b288b18795b0afb1e14da2f7390dea9faa97ed"
-    },
-    {
-      "path": "src/VFX/VFXInstance.cpp",
-      "bytes": 16100,
-      "git_blob_sha1": "530ea034f077fdea0cdc334be61637ad444f0335"
-    },
-    {
-      "path": "src/VFX/VFXInstance.h",
-      "bytes": 1682,
-      "git_blob_sha1": "8d54d26bc2938e7a0b4d8e623b5d31923a19b9e8"
-    },
-    {
-      "path": "src/VFX/VFXRuntime.cpp",
-      "bytes": 6915,
-      "git_blob_sha1": "81f1f5f3222fd7a8aee7c578e13c1d887fa2601c",
-      "sha256": "8F9242990C4D0FBBC01C9C56FD22847703D3E6CF9157C150470EF70081D500E2"
-    },
-    {
-      "path": "src/VFX/VFXRuntime.h",
-      "bytes": 284,
-      "git_blob_sha1": "2d537ca4aab0054dacefe1a0bd8c930bbef72fdd"
-    },
-    {
-      "path": "tests/cap_policy_tests.cpp",
-      "bytes": 640,
-      "git_blob_sha1": "797cfae6dccd36fdaa3eaf11c389c7b522cee612"
-    },
-    {
-      "path": "tests/circle_flight_policy_tests.cpp",
-      "bytes": 1098,
-      "git_blob_sha1": "81658316ec6fdb9bde1c910271793d15e3fa0ad6"
-    },
-    {
-      "path": "Tests/CircleTint_lifetime_host.cpp",
-      "bytes": 9702,
-      "git_blob_sha1": "74ff77701a6b3247100a5d1d74431210c27c3b57"
-    },
-    {
-      "path": "tests/damage_policy_tests.cpp",
-      "bytes": 678,
-      "git_blob_sha1": "66ba8dab5b09970b518c2f89d281d40ad8101078"
-    },
-    {
-      "path": "Tests/Presentation_menu_host.cpp",
-      "bytes": 7281,
-      "git_blob_sha1": "78998b6c4e58b3fd1549d16b004d3ba0f245b5f2"
-    },
-    {
-      "path": "tests/presentation_policy_tests.cpp",
-      "bytes": 2328,
-      "git_blob_sha1": "e72eeccf8e2f438f844174c105e5d2e98b36aee8"
-    },
-    {
-      "path": "tests/presentation_settings_win32_tests.cpp",
-      "bytes": 3438,
-      "git_blob_sha1": "55692ca0944235b5157d1580bfc8ba413a53cc00"
+      "git_blob_sha1": "b2620afd06c2786b35190a4111d5a0b5b8ab0529",
+      "bytes": 383974
     },
     {
       "path": "THIRD_PARTY_LICENSES/CommonLibSSE-NG.txt",
-      "bytes": 1074,
-      "git_blob_sha1": "664256ddd1b95b36a9c493611f432cd97b85deb7"
+      "git_blob_sha1": "664256ddd1b95b36a9c493611f432cd97b85deb7",
+      "bytes": 1074
     },
     {
       "path": "THIRD_PARTY_LICENSES/fmt.txt",
-      "bytes": 1431,
-      "git_blob_sha1": "1cd1ef92696b65b2ecb0e560e622f0a0e869dcf3"
+      "git_blob_sha1": "1cd1ef92696b65b2ecb0e560e622f0a0e869dcf3",
+      "bytes": 1431
     },
     {
       "path": "THIRD_PARTY_LICENSES/spdlog.txt",
-      "bytes": 1323,
-      "git_blob_sha1": "4b1b23357f9685fb6b6291aa33489fc9fe1c122c"
+      "git_blob_sha1": "4b1b23357f9685fb6b6291aa33489fc9fe1c122c",
+      "bytes": 1323
+    },
+    {
+      "path": "Tests/CircleTint_lifetime_host.cpp",
+      "git_blob_sha1": "74ff77701a6b3247100a5d1d74431210c27c3b57",
+      "bytes": 9702
+    },
+    {
+      "path": "Tests/Presentation_menu_host.cpp",
+      "git_blob_sha1": "78998b6c4e58b3fd1549d16b004d3ba0f245b5f2",
+      "bytes": 7281
+    },
+    {
+      "path": "cmake/ports/directxtk/portfile.cmake",
+      "git_blob_sha1": "fc6a4faaf09e44884112f995c16baa285b8a148c",
+      "bytes": 1199
+    },
+    {
+      "path": "cmake/ports/directxtk/vcpkg.json",
+      "git_blob_sha1": "c548f7517d4beb80e465325e90bee5f521019194",
+      "bytes": 275
+    },
+    {
+      "path": "cmake/toolchains/clang-cl-cross.cmake",
+      "git_blob_sha1": "eb974136051eccd124dabe91043a73a5e96d3356",
+      "bytes": 3383
+    },
+    {
+      "path": "cmake/triplets/x64-llvm-mingw-static.cmake",
+      "git_blob_sha1": "1f28a18dc2d4a61bfc8cd324e0380edf4d3069a3",
+      "bytes": 424
+    },
+    {
+      "path": "cmake/version.rc.in",
+      "git_blob_sha1": "456f800787580bc25c26eaa63b29b15dea29e934",
+      "bytes": 982
+    },
+    {
+      "path": "src/Arcana/ArsenalFeatures.inl",
+      "git_blob_sha1": "06f8faf1bc66aaf84cfdb41e04a3ec2f6e90e95d",
+      "bytes": 8660
+    },
+    {
+      "path": "src/Arcana/AudioPresentation.inl",
+      "git_blob_sha1": "c8d226162bcfd9e0e4f162187308f74b67dc5f48",
+      "bytes": 1420
+    },
+    {
+      "path": "src/Arcana/Balance.inl",
+      "git_blob_sha1": "df51d966f822d2a707ec7386fae04eb7669c79df",
+      "bytes": 5485
+    },
+    {
+      "path": "src/Arcana/BeamPresentation.inl",
+      "git_blob_sha1": "fc1e53fd8e80ecb3dfa9ba6b5bd579edbedd51c5",
+      "bytes": 8281
+    },
+    {
+      "path": "src/Arcana/BurstPresentation.inl",
+      "git_blob_sha1": "b0ad737c92a535c9e4f3507aaa23adf1de31180b",
+      "bytes": 3866
+    },
+    {
+      "path": "src/Arcana/Casting.inl",
+      "git_blob_sha1": "c6050e1c8e07f3980c99944445e93d35c821cb58",
+      "bytes": 15437
+    },
+    {
+      "path": "src/Arcana/CirclePresentation.inl",
+      "git_blob_sha1": "ae10359842d9cfb3839a858909a547746d045a4c",
+      "bytes": 5868
+    },
+    {
+      "path": "src/Arcana/Design.h",
+      "git_blob_sha1": "5700b7ad216e3ff0676d2bcacdd31c5898a00a69",
+      "bytes": 13184
+    },
+    {
+      "path": "src/Arcana/Flight.inl",
+      "git_blob_sha1": "1aeb97a932e34d87bdf9aa58ed555aff6e0044fc",
+      "bytes": 17203
+    },
+    {
+      "path": "src/Arcana/FlightCombat.inl",
+      "git_blob_sha1": "28f636540b1fb7a74e367108cc642c256eaae0e4",
+      "bytes": 7975
+    },
+    {
+      "path": "src/Arcana/FlightCombatPolicy.h",
+      "git_blob_sha1": "777702603e19cc68007ba57874f398c4b56c3f52",
+      "bytes": 2836
+    },
+    {
+      "path": "src/Arcana/FlightLegPoseData.h",
+      "git_blob_sha1": "9965124f5a9a085da6a5d005a1771546ab0b6fc7",
+      "bytes": 60354
+    },
+    {
+      "path": "src/Arcana/FlightPolicy.h",
+      "git_blob_sha1": "de906da24d65d907e9f160bfcfe2b3eeb049eca3",
+      "bytes": 2097
+    },
+    {
+      "path": "src/Arcana/GunFlight.inl",
+      "git_blob_sha1": "750e2f92be038488fd72325e7e183fe159c854fa",
+      "bytes": 10983
+    },
+    {
+      "path": "src/Arcana/HandUpdate.inl",
+      "git_blob_sha1": "d93822246e07ec2ebb036d40b995d0aef0cd8a83",
+      "bytes": 7096
+    },
+    {
+      "path": "src/Arcana/IntegratedFormMap.h",
+      "git_blob_sha1": "7b94cce8895be45cf1290b44b789ec45e6f50118",
+      "bytes": 14462
+    },
+    {
+      "path": "src/Arcana/Integration.h",
+      "git_blob_sha1": "57317e7e9161c01e0ba17ec38a09305adf5ab03b",
+      "bytes": 1821
+    },
+    {
+      "path": "src/Arcana/LayoutData.h",
+      "git_blob_sha1": "6fb18310f9bd99d2ba43f62f90a43de0ad1f8d95",
+      "bytes": 1808
+    },
+    {
+      "path": "src/Arcana/ParryPolicy.h",
+      "git_blob_sha1": "044b28f505111d8b25dcc4c83588d0dce8fca4dc",
+      "bytes": 557
+    },
+    {
+      "path": "src/Arcana/PlacementPolicy.h",
+      "git_blob_sha1": "e2ab189dc83e31033c3a71788984a58749bdc504",
+      "bytes": 1595
+    },
+    {
+      "path": "src/Arcana/Plugin.cpp",
+      "git_blob_sha1": "30d1b4a3ceb0f4cb17d08108a0497cd10d90e463",
+      "bytes": 14596
+    },
+    {
+      "path": "src/Arcana/Rain.inl",
+      "git_blob_sha1": "b35eb490422549eee374fcfcf60967f48343d05a",
+      "bytes": 5936
+    },
+    {
+      "path": "src/Arcana/RainImpact.inl",
+      "git_blob_sha1": "ff7ea4b3fc638ef90d4272618ce30143e1734191",
+      "bytes": 9509
+    },
+    {
+      "path": "src/Arcana/RainMuzzles.inl",
+      "git_blob_sha1": "d6236f128cd11887a8d0876dec156fde8ae5eac8",
+      "bytes": 3103
+    },
+    {
+      "path": "src/Arcana/RainTimeline.h",
+      "git_blob_sha1": "fdea345d024a2fd9f0aaafae7abf00b785de944b",
+      "bytes": 2162
+    },
+    {
+      "path": "src/Arcana/SOURCE_PROVENANCE.md",
+      "git_blob_sha1": "7f965865624ce489de898b4ccdc6d14ae29320b8",
+      "bytes": 3443
+    },
+    {
+      "path": "src/Arcana/Sentry.inl",
+      "git_blob_sha1": "4a2d64dd6a71350fd38f394edba40e2ea3cffb30",
+      "bytes": 5810
+    },
+    {
+      "path": "src/Arcana/SentryPolicy.h",
+      "git_blob_sha1": "96def906736201a85c606bfd923dc0f99b336316",
+      "bytes": 1259
+    },
+    {
+      "path": "src/Arcana/SolarFlight.inl",
+      "git_blob_sha1": "248e8a5207550a70c425b4d2021433ecd841709a",
+      "bytes": 4855
+    },
+    {
+      "path": "src/Arcana/Tracking.inl",
+      "git_blob_sha1": "1881c23dd7918418d1b54d187aee00e154fa88ca",
+      "bytes": 3216
+    },
+    {
+      "path": "src/Arcana/WorldFormationData.h",
+      "git_blob_sha1": "2c8dab99202cb7df080704b29380334b744c2d16",
+      "bytes": 1230
+    },
+    {
+      "path": "src/Arcana/WorldUpdate.inl",
+      "git_blob_sha1": "97d1ecff37c03a74c65a2c2f6b63eae8fc3bdb6c",
+      "bytes": 2496
+    },
+    {
+      "path": "src/Audio/AudioPolicy.h",
+      "git_blob_sha1": "822e015541a77ef8509241ae449954c15c8c8bc9",
+      "bytes": 465
+    },
+    {
+      "path": "src/Audio/SpellAudio.cpp",
+      "git_blob_sha1": "7e175f605075547cc24769f357cea61eaf849aea",
+      "bytes": 12017
+    },
+    {
+      "path": "src/Audio/SpellAudio.h",
+      "git_blob_sha1": "2239c96c8c5c050e41127b9bf976a9b362541478",
+      "bytes": 489
+    },
+    {
+      "path": "src/Charge/ChargeProfile.cpp",
+      "git_blob_sha1": "ddf2165a969f8a4e8f4accd04cbe7aa2edcdec37",
+      "bytes": 2578
+    },
+    {
+      "path": "src/Charge/ChargeProfile.h",
+      "git_blob_sha1": "84e756a3e9dc725434c66c3a477c7613ec6bae4b",
+      "bytes": 958
+    },
+    {
+      "path": "src/Charge/ChargeRuntime.cpp",
+      "git_blob_sha1": "f8003f1ead31dd66daf758c517a5f49a48fba262",
+      "bytes": 40189
+    },
+    {
+      "path": "src/Charge/ChargeRuntime.h",
+      "git_blob_sha1": "7b6745f51e5e015578b9a4d4fc7af14279b9a5c0",
+      "bytes": 294
+    },
+    {
+      "path": "src/Charge/ChargeSession.cpp",
+      "git_blob_sha1": "927db635e1a8148e67d8e65c56b4325e9ca37e3c",
+      "bytes": 5517
+    },
+    {
+      "path": "src/Charge/ChargeSession.h",
+      "git_blob_sha1": "8552d740e3d8160671c4f217c75ebca8b1cc7bdd",
+      "bytes": 1876
+    },
+    {
+      "path": "src/Charge/MagickaChargeArbiter.cpp",
+      "git_blob_sha1": "4d69fc06b80628e9d9d5513376dd1df3276976dd",
+      "bytes": 2350
+    },
+    {
+      "path": "src/Charge/MagickaChargeArbiter.h",
+      "git_blob_sha1": "9820f13afbe7f39fc0a70774c1615e6ae3040bd6",
+      "bytes": 6724
+    },
+    {
+      "path": "src/Combat/ActorBounds.cpp",
+      "git_blob_sha1": "21a088c45ad9035bed921dbf532eb8f92cc61e49",
+      "bytes": 2351
+    },
+    {
+      "path": "src/Combat/ActorBounds.h",
+      "git_blob_sha1": "d17e71750086263029457f90f9b264859464396b",
+      "bytes": 575
+    },
+    {
+      "path": "src/Combat/BeamCollision.cpp",
+      "git_blob_sha1": "886535ade1d66c027e2c6c9b0138e26acc3e62ed",
+      "bytes": 22912
+    },
+    {
+      "path": "src/Combat/BeamCollision.h",
+      "git_blob_sha1": "629f0e717f66a04a3d6349f89ce01c4a509ba802",
+      "bytes": 2773
+    },
+    {
+      "path": "src/Combat/FixedDamage.cpp",
+      "git_blob_sha1": "3f67811d30da376c5d688e9cb86eef7fe8088517",
+      "bytes": 1297
+    },
+    {
+      "path": "src/Combat/FixedDamage.h",
+      "git_blob_sha1": "f3f06ca12538e6cd98f6313806bb881d2c34ffe8",
+      "bytes": 264
+    },
+    {
+      "path": "src/Combat/TargetFormation.cpp",
+      "git_blob_sha1": "620b10fd1abea416ce973a24043b3971c197665d",
+      "bytes": 17168
+    },
+    {
+      "path": "src/Combat/TargetFormation.h",
+      "git_blob_sha1": "8e4366aac18f0c226ec0700a131b467ff167fa78",
+      "bytes": 2358
+    },
+    {
+      "path": "src/Combat/TriggerFirewall.h",
+      "git_blob_sha1": "7bf56600f193e9006b9960e7eff97222ef5be742",
+      "bytes": 1848
+    },
+    {
+      "path": "src/Combat/WeaponHitSource.cpp",
+      "git_blob_sha1": "ea2af34e8eb90f4924010fb795d3fee00ab63e2b",
+      "bytes": 5118
+    },
+    {
+      "path": "src/Combat/WeaponHitSource.h",
+      "git_blob_sha1": "19b82b59f9ecc3ff87cf8066e1384cd5bf67a86b",
+      "bytes": 520
+    },
+    {
+      "path": "src/Core/DamagePolicy.h",
+      "git_blob_sha1": "9f875b783181c1818ff4bab02874dd2995347bae",
+      "bytes": 842
+    },
+    {
+      "path": "src/Core/DamageSettings.cpp",
+      "git_blob_sha1": "3f711376b107ed20a8b9fde465079d2869fa03db",
+      "bytes": 13336
+    },
+    {
+      "path": "src/Core/DamageSettings.h",
+      "git_blob_sha1": "76b2b4a951ece8775f64052c06aa491822d27a9a",
+      "bytes": 358
+    },
+    {
+      "path": "src/Core/DataCache.cpp",
+      "git_blob_sha1": "7cc765ca22fa40d0aa35636dc8d94a600b62ff77",
+      "bytes": 2460
+    },
+    {
+      "path": "src/Core/DataCache.h",
+      "git_blob_sha1": "2f57f08d48f78da42b679061f842a46c9b086368",
+      "bytes": 646
+    },
+    {
+      "path": "src/Core/ExclusiveCast.h",
+      "git_blob_sha1": "eaa56389bad395ebe702738e397e34eda0440531",
+      "bytes": 942
+    },
+    {
+      "path": "src/Core/FlightMenuPolicy.h",
+      "git_blob_sha1": "feae139097210c667f9d0b813408f4e0f9d11017",
+      "bytes": 877
+    },
+    {
+      "path": "src/Core/MagickaTransaction.cpp",
+      "git_blob_sha1": "2ac7acda1ca310e6331675847a6de27445b543f8",
+      "bytes": 1057
+    },
+    {
+      "path": "src/Core/MagickaTransaction.h",
+      "git_blob_sha1": "56f05b0c1db699924134c51d71baabe4f978c5ad",
+      "bytes": 319
+    },
+    {
+      "path": "src/Core/PresentationMenu.inl",
+      "git_blob_sha1": "f9607be42f94a20138c90e71ebc4b26230e5fcd7",
+      "bytes": 11805
+    },
+    {
+      "path": "src/Core/PresentationPolicy.h",
+      "git_blob_sha1": "0fd811b6e41ce26bfd5259812b996f573c9e0225",
+      "bytes": 7779
+    },
+    {
+      "path": "src/Core/PresentationSettings.cpp",
+      "git_blob_sha1": "26bb2f794e199caf1a059925fde4ad962c383a97",
+      "bytes": 5987
+    },
+    {
+      "path": "src/Core/PresentationSettings.h",
+      "git_blob_sha1": "0bd97f83afa5472cecd477c166f31df5fd1fb1f7",
+      "bytes": 479
+    },
+    {
+      "path": "src/Core/Runtime.cpp",
+      "git_blob_sha1": "b99d069727c69a52ff93a36f99ab38e1dc0b7da0",
+      "bytes": 4790
+    },
+    {
+      "path": "src/Core/Runtime.h",
+      "git_blob_sha1": "557172b5cccddc55af16b4d389df484a0636d6aa",
+      "bytes": 378
+    },
+    {
+      "path": "src/Core/RuntimeSupport.h",
+      "git_blob_sha1": "1d5017b9200adc17e21564ffcb113f6ade9cc45e",
+      "bytes": 573
+    },
+    {
+      "path": "src/PCH.h",
+      "git_blob_sha1": "5ecc6363ad69266ba19da100e93b7b2442fde0c2",
+      "bytes": 382
+    },
+    {
+      "path": "src/Plugin.cpp",
+      "git_blob_sha1": "a43749a0a8c2613278400edf68ba3a2378329c4d",
+      "bytes": 4506
+    },
+    {
+      "path": "src/Spells/ArcanaLimiterRuntime.cpp",
+      "git_blob_sha1": "20ce8736edd6350694b9be282d2a740e4647f100",
+      "bytes": 4867
+    },
+    {
+      "path": "src/Spells/ArcanaLimiterRuntime.h",
+      "git_blob_sha1": "75fa37c54eb51c7b0f5a34560ef6d38727048118",
+      "bytes": 381
+    },
+    {
+      "path": "src/Spells/JudgementProfile.cpp",
+      "git_blob_sha1": "6d38b4f763b4015998a03b32223132b4e51a736b",
+      "bytes": 5226
+    },
+    {
+      "path": "src/Spells/JudgementProfile.h",
+      "git_blob_sha1": "9b9bb05aa18fc1ddd50e4a84347c3beebf1a55d8",
+      "bytes": 2707
+    },
+    {
+      "path": "src/Spells/JudgementRuntime.cpp",
+      "git_blob_sha1": "eed1626ec2457aa9a8409ca288a3a778af55847b",
+      "bytes": 66026
+    },
+    {
+      "path": "src/Spells/JudgementRuntime.h",
+      "git_blob_sha1": "0ff314af5717be0f6e4e7f08778f53192054bd3e",
+      "bytes": 7094
+    },
+    {
+      "path": "src/Spells/MagicianChargeVisual.cpp",
+      "git_blob_sha1": "02ce6c501846c737daaccfd7fae6278b89f12a24",
+      "bytes": 16558
+    },
+    {
+      "path": "src/Spells/MagicianChargeVisual.h",
+      "git_blob_sha1": "1913782f772918cba62b070f5e424595d79c292a",
+      "bytes": 2932
+    },
+    {
+      "path": "src/Spells/MagicianProfile.cpp",
+      "git_blob_sha1": "5d54621e27a6171de1796463e230749d08b47d45",
+      "bytes": 10615
+    },
+    {
+      "path": "src/Spells/MagicianProfile.h",
+      "git_blob_sha1": "f9d79a58d8c3c206608ead9062cb2a514b1d4f77",
+      "bytes": 1153
+    },
+    {
+      "path": "src/Spells/MagicianRuntime.cpp",
+      "git_blob_sha1": "353e520b812159f79651c30be9b04c8ebed35504",
+      "bytes": 31402
+    },
+    {
+      "path": "src/Spells/MagicianRuntime.h",
+      "git_blob_sha1": "85d1c4e46622af09fa2de956229cdc9df2b57be2",
+      "bytes": 1037
+    },
+    {
+      "path": "src/Spells/TemperanceRuntime.cpp",
+      "git_blob_sha1": "2e2882511310f04d337e3636dfdb82cbff6c157e",
+      "bytes": 57625
+    },
+    {
+      "path": "src/Spells/TemperanceRuntime.h",
+      "git_blob_sha1": "e26fdc41b4b99d5a28769d066614c000ef094124",
+      "bytes": 350
+    },
+    {
+      "path": "src/Spells/WorldFormation.cpp",
+      "git_blob_sha1": "ecb5ac88f3c63ec9ccb4c9b6d97df148a5c54946",
+      "bytes": 1488
+    },
+    {
+      "path": "src/Spells/WorldFormation.h",
+      "git_blob_sha1": "59775ec3f01dcd71ba730da0c3238535f10ed806",
+      "bytes": 786
+    },
+    {
+      "path": "src/Spells/WorldFormationData.h",
+      "git_blob_sha1": "03018d7e3707a5a20025043a81ebbdb0e8479c9e",
+      "bytes": 1247
+    },
+    {
+      "path": "src/Spells/WorldProfile.cpp",
+      "git_blob_sha1": "77bbc15f10632f2686bc8125c10049926d606afb",
+      "bytes": 1555
+    },
+    {
+      "path": "src/Spells/WorldProfile.h",
+      "git_blob_sha1": "7c878c6964430b6a99d2dd061e0389f212cd0d88",
+      "bytes": 1093
+    },
+    {
+      "path": "src/Spells/WorldRuntime.cpp",
+      "git_blob_sha1": "ffd2c19c8a4c3d5574ff14583fec57d9c5720446",
+      "bytes": 55285
+    },
+    {
+      "path": "src/Spells/WorldRuntime.h",
+      "git_blob_sha1": "a6ff0052643391b92c661f013b0f9d51e50756c9",
+      "bytes": 1300
+    },
+    {
+      "path": "src/VFX/AssetCatalog.cpp",
+      "git_blob_sha1": "f6ce6143966be317f32ef38f5f082793cebf1cfc",
+      "bytes": 4652
+    },
+    {
+      "path": "src/VFX/AssetCatalog.h",
+      "git_blob_sha1": "71bc726199e1fb6b45e11228bb182e3278af6113",
+      "bytes": 885
+    },
+    {
+      "path": "src/VFX/BeamRenderer.cpp",
+      "git_blob_sha1": "8ba92b8564c8cd8756c3ce4018b20bb93db84d3f",
+      "bytes": 14759
+    },
+    {
+      "path": "src/VFX/BeamRenderer.h",
+      "git_blob_sha1": "895a60dd0c4137aed81e23e620a660118be2b772",
+      "bytes": 3076
+    },
+    {
+      "path": "src/VFX/Choreography.cpp",
+      "git_blob_sha1": "96d4110735b99d43eaf08c1a9cd4622fa4b9bc3f",
+      "bytes": 16894
+    },
+    {
+      "path": "src/VFX/Choreography.h",
+      "git_blob_sha1": "1c9afa00216bdefcc5530056a5273d0b556a8ed3",
+      "bytes": 2789
+    },
+    {
+      "path": "src/VFX/CircleMotion.h",
+      "git_blob_sha1": "0911de05b31f73d7283c5be83650905c17b556eb",
+      "bytes": 867
+    },
+    {
+      "path": "src/VFX/CircleOwnershipPolicy.h",
+      "git_blob_sha1": "9a04efb2ef573b1f6f38a0a041b408366d4b8b90",
+      "bytes": 483
+    },
+    {
+      "path": "src/VFX/CircleRenderer.cpp",
+      "git_blob_sha1": "691efdf96780f2c49efbd1158cfc8b444a067b68",
+      "bytes": 3052
+    },
+    {
+      "path": "src/VFX/CircleRenderer.h",
+      "git_blob_sha1": "dde206c54be650bb4f11a1c83903fed038c8c253",
+      "bytes": 2994
+    },
+    {
+      "path": "src/VFX/CircleTint.cpp",
+      "git_blob_sha1": "21c50d624ffc10db937e07052dde80b5e5558f00",
+      "bytes": 14071
+    },
+    {
+      "path": "src/VFX/CircleTint.h",
+      "git_blob_sha1": "9aa59e4677473abf48cd9870109921f8e9d172a0",
+      "bytes": 523
+    },
+    {
+      "path": "src/VFX/EngineArtRequest.h",
+      "git_blob_sha1": "a8f6e09e62a63261a1867d8fb732c9b02880efa2",
+      "bytes": 702
+    },
+    {
+      "path": "src/VFX/EngineCircle.cpp",
+      "git_blob_sha1": "90ae27ec3b9004df88440a2e80fea086afa5a4fa",
+      "bytes": 11731
+    },
+    {
+      "path": "src/VFX/EngineCircle.h",
+      "git_blob_sha1": "75b9526030147efd7a0f753acd9c2ecbda0ae1c6",
+      "bytes": 767
+    },
+    {
+      "path": "src/VFX/PresentationMath.h",
+      "git_blob_sha1": "fa952cc52365947c4d3a7d2847a01e1ca507368e",
+      "bytes": 612
+    },
+    {
+      "path": "src/VFX/TransientVFXManager.cpp",
+      "git_blob_sha1": "99ddaf512cc783491bac711b1482bb23a56a9f25",
+      "bytes": 60759
+    },
+    {
+      "path": "src/VFX/TransientVFXManager.h",
+      "git_blob_sha1": "38b288b18795b0afb1e14da2f7390dea9faa97ed",
+      "bytes": 4774
+    },
+    {
+      "path": "src/VFX/VFXInstance.cpp",
+      "git_blob_sha1": "530ea034f077fdea0cdc334be61637ad444f0335",
+      "bytes": 16100
+    },
+    {
+      "path": "src/VFX/VFXInstance.h",
+      "git_blob_sha1": "8d54d26bc2938e7a0b4d8e623b5d31923a19b9e8",
+      "bytes": 1682
+    },
+    {
+      "path": "src/VFX/VFXRuntime.cpp",
+      "git_blob_sha1": "81f1f5f3222fd7a8aee7c578e13c1d887fa2601c",
+      "bytes": 6915
+    },
+    {
+      "path": "src/VFX/VFXRuntime.h",
+      "git_blob_sha1": "2d537ca4aab0054dacefe1a0bd8c930bbef72fdd",
+      "bytes": 284
+    },
+    {
+      "path": "tests/cap_policy_tests.cpp",
+      "git_blob_sha1": "797cfae6dccd36fdaa3eaf11c389c7b522cee612",
+      "bytes": 640
+    },
+    {
+      "path": "tests/circle_flight_policy_tests.cpp",
+      "git_blob_sha1": "81658316ec6fdb9bde1c910271793d15e3fa0ad6",
+      "bytes": 1098
+    },
+    {
+      "path": "tests/damage_policy_tests.cpp",
+      "git_blob_sha1": "66ba8dab5b09970b518c2f89d281d40ad8101078",
+      "bytes": 678
+    },
+    {
+      "path": "tests/presentation_policy_tests.cpp",
+      "git_blob_sha1": "e72eeccf8e2f438f844174c105e5d2e98b36aee8",
+      "bytes": 2328
+    },
+    {
+      "path": "tests/presentation_settings_win32_tests.cpp",
+      "git_blob_sha1": "55692ca0944235b5157d1580bfc8ba413a53cc00",
+      "bytes": 3438
     },
     {
       "path": "tools/circle_adapter.cpp",
-      "bytes": 1725,
-      "git_blob_sha1": "8cba6ba044ee3f6530ab134b89728280dd231b30"
+      "git_blob_sha1": "8cba6ba044ee3f6530ab134b89728280dd231b30",
+      "bytes": 1725
     },
     {
       "path": "tools/esp_integration.cs",
-      "bytes": 5661,
-      "git_blob_sha1": "9315d3ac90f308683ee2758831637b8c0d36e94a"
+      "git_blob_sha1": "9315d3ac90f308683ee2758831637b8c0d36e94a",
+      "bytes": 5661
     },
     {
       "path": "tools/esp_records.py",
-      "bytes": 1393,
-      "git_blob_sha1": "9f3f60fb75a862186856233cdb99863861110e89"
-    },
-    {
-      "path": "tools/formation_editor/app.js",
-      "bytes": 22973,
-      "git_blob_sha1": "bb72c2b62492a68ce3e12910b41cfcfd7a5bfa2b"
-    },
-    {
-      "path": "tools/formation_editor/engine.js",
-      "bytes": 5140,
-      "git_blob_sha1": "4aaf224facf4d25f15512787a0a27ac372485334"
-    },
-    {
-      "path": "tools/formation_editor/examples/ai-coordinate-examples.json",
-      "bytes": 18197,
-      "git_blob_sha1": "48c6800fe7c4a673352bd5904dc09ddda3c3cf51"
-    },
-    {
-      "path": "tools/formation_editor/examples/ai-reference-guide.json",
-      "bytes": 2552,
-      "git_blob_sha1": "0464f470d318ce0297482a8f72f51fe727dd76b5"
-    },
-    {
-      "path": "tools/formation_editor/index.html",
-      "bytes": 10559,
-      "git_blob_sha1": "2b55539ee26e884808c654261e5337ddccdc6a8b"
+      "git_blob_sha1": "9f3f60fb75a862186856233cdb99863861110e89",
+      "bytes": 1393
     },
     {
       "path": "tools/formation_editor/LICENSE",
-      "bytes": 1061,
-      "git_blob_sha1": "0de68736dcfe137b75fc8c585e3a2edfbcaa7d59"
-    },
-    {
-      "path": "tools/formation_editor/presets.js",
-      "bytes": 49992,
-      "git_blob_sha1": "f870c02a2047a92f8c8b12daee55339bd6d6fc36"
-    },
-    {
-      "path": "tools/formation_editor/presets/toam-reviewed.json",
-      "bytes": 120916,
-      "git_blob_sha1": "4a31ae9efb3c45929ddce108d55fde13288c1cc2"
+      "git_blob_sha1": "0de68736dcfe137b75fc8c585e3a2edfbcaa7d59",
+      "bytes": 1061
     },
     {
       "path": "tools/formation_editor/PUBLICATION_NOTICE.md",
-      "bytes": 802,
-      "git_blob_sha1": "c5db85f6fb4b2b0a47c0841a8b111e76b2ba8e67"
+      "git_blob_sha1": "c5db85f6fb4b2b0a47c0841a8b111e76b2ba8e67",
+      "bytes": 802
     },
     {
       "path": "tools/formation_editor/README_EN.md",
-      "bytes": 8299,
-      "git_blob_sha1": "c467a09fabffcf4d4f1dccc1512f8959e55d3865"
+      "git_blob_sha1": "c467a09fabffcf4d4f1dccc1512f8959e55d3865",
+      "bytes": 8299
     },
     {
       "path": "tools/formation_editor/README_KR.md",
-      "bytes": 8622,
-      "git_blob_sha1": "0975b513c8bbd4e2910f276ec37404683db6f51b"
-    },
-    {
-      "path": "tools/formation_editor/reference/current-runtime-layout.json",
-      "bytes": 4282,
-      "git_blob_sha1": "e9a26e65363c41508e9f063def51af764d20183a"
-    },
-    {
-      "path": "tools/formation_editor/reference/manual-layout-20261023-0145.json",
-      "bytes": 9239,
-      "git_blob_sha1": "3ab5f50357da8547e853489c067300c674311179"
-    },
-    {
-      "path": "tools/formation_editor/reference/source-parameters.json",
-      "bytes": 1717,
-      "git_blob_sha1": "71f05a1c656b7594e6531a0c0d74918751fd167b"
+      "git_blob_sha1": "0975b513c8bbd4e2910f276ec37404683db6f51b",
+      "bytes": 8622
     },
     {
       "path": "tools/formation_editor/SCHEMA.md",
-      "bytes": 2503,
-      "git_blob_sha1": "8b6e9298bdd5cb3497cf749d0cff2a6bd249feca"
-    },
-    {
-      "path": "tools/formation_editor/tests/engine.test.cjs",
-      "bytes": 2016,
-      "git_blob_sha1": "b9d9705663ff7fb5befbd63365a8453dc9851aba"
+      "git_blob_sha1": "8b6e9298bdd5cb3497cf749d0cff2a6bd249feca",
+      "bytes": 2503
     },
     {
       "path": "tools/formation_editor/VERIFICATION.md",
-      "bytes": 659,
-      "git_blob_sha1": "719cc0540663aad10fa83d4df4cad6cd108c4062"
+      "git_blob_sha1": "719cc0540663aad10fa83d4df4cad6cd108c4062",
+      "bytes": 659
     },
     {
-      "path": "tools/layout_editor/baseline.json",
-      "bytes": 8808,
-      "git_blob_sha1": "2d6981de9217a79246f0f0675a738b5899984ec0"
+      "path": "tools/formation_editor/app.js",
+      "git_blob_sha1": "bb72c2b62492a68ce3e12910b41cfcfd7a5bfa2b",
+      "bytes": 22973
     },
     {
-      "path": "tools/layout_editor/current-runtime-layout.json",
-      "bytes": 4282,
-      "git_blob_sha1": "e9a26e65363c41508e9f063def51af764d20183a"
+      "path": "tools/formation_editor/engine.js",
+      "git_blob_sha1": "4aaf224facf4d25f15512787a0a27ac372485334",
+      "bytes": 5140
     },
     {
-      "path": "tools/layout_editor/index.html",
-      "bytes": 152431,
-      "git_blob_sha1": "f2589e6167fc73d52a55d03b9bc4c22b8c40f3fd"
+      "path": "tools/formation_editor/examples/ai-coordinate-examples.json",
+      "git_blob_sha1": "48c6800fe7c4a673352bd5904dc09ddda3c3cf51",
+      "bytes": 18197
     },
     {
-      "path": "tools/layout_editor/manual-layout-20261023-0145.json",
-      "bytes": 9239,
-      "git_blob_sha1": "3ab5f50357da8547e853489c067300c674311179"
+      "path": "tools/formation_editor/examples/ai-reference-guide.json",
+      "git_blob_sha1": "0464f470d318ce0297482a8f72f51fe727dd76b5",
+      "bytes": 2552
+    },
+    {
+      "path": "tools/formation_editor/index.html",
+      "git_blob_sha1": "2b55539ee26e884808c654261e5337ddccdc6a8b",
+      "bytes": 10559
+    },
+    {
+      "path": "tools/formation_editor/presets.js",
+      "git_blob_sha1": "f870c02a2047a92f8c8b12daee55339bd6d6fc36",
+      "bytes": 49992
+    },
+    {
+      "path": "tools/formation_editor/presets/toam-reviewed.json",
+      "git_blob_sha1": "4a31ae9efb3c45929ddce108d55fde13288c1cc2",
+      "bytes": 120916
+    },
+    {
+      "path": "tools/formation_editor/reference/current-runtime-layout.json",
+      "git_blob_sha1": "e9a26e65363c41508e9f063def51af764d20183a",
+      "bytes": 4282
+    },
+    {
+      "path": "tools/formation_editor/reference/manual-layout-20261023-0145.json",
+      "git_blob_sha1": "3ab5f50357da8547e853489c067300c674311179",
+      "bytes": 9239
+    },
+    {
+      "path": "tools/formation_editor/reference/source-parameters.json",
+      "git_blob_sha1": "71f05a1c656b7594e6531a0c0d74918751fd167b",
+      "bytes": 1717
+    },
+    {
+      "path": "tools/formation_editor/tests/engine.test.cjs",
+      "git_blob_sha1": "b9d9705663ff7fb5befbd63365a8453dc9851aba",
+      "bytes": 2016
     },
     {
       "path": "tools/layout_editor/PROVENANCE.json",
-      "bytes": 1078,
-      "git_blob_sha1": "76b6e5ad722161ff54956bd93af1a2b634a7d648"
+      "git_blob_sha1": "76b6e5ad722161ff54956bd93af1a2b634a7d648",
+      "bytes": 1078
     },
     {
       "path": "tools/layout_editor/README_KO.md",
-      "bytes": 1299,
-      "git_blob_sha1": "fc20287186566fda5702377a2570da4f8879c1a9"
+      "git_blob_sha1": "fc20287186566fda5702377a2570da4f8879c1a9",
+      "bytes": 1299
     },
     {
       "path": "tools/layout_editor/README_TOAM.md",
-      "bytes": 2305,
-      "git_blob_sha1": "b44108615e306660acf6bf69d8196a9ca3813f45"
+      "git_blob_sha1": "b44108615e306660acf6bf69d8196a9ca3813f45",
+      "bytes": 2305
     },
     {
-      "path": "tools/staff_cloth/nifly_mesh_audit.cpp",
-      "bytes": 1656,
-      "git_blob_sha1": "d075c08ca3f45829dd1bdb97e40cb033be5da777"
+      "path": "tools/layout_editor/baseline.json",
+      "git_blob_sha1": "2d6981de9217a79246f0f0675a738b5899984ec0",
+      "bytes": 8808
+    },
+    {
+      "path": "tools/layout_editor/current-runtime-layout.json",
+      "git_blob_sha1": "e9a26e65363c41508e9f063def51af764d20183a",
+      "bytes": 4282
+    },
+    {
+      "path": "tools/layout_editor/index.html",
+      "git_blob_sha1": "f2589e6167fc73d52a55d03b9bc4c22b8c40f3fd",
+      "bytes": 152431
+    },
+    {
+      "path": "tools/layout_editor/manual-layout-20261023-0145.json",
+      "git_blob_sha1": "3ab5f50357da8547e853489c067300c674311179",
+      "bytes": 9239
     },
     {
       "path": "tools/staff_cloth/README.md",
-      "bytes": 2242,
-      "git_blob_sha1": "4a753e5bb743e143b397ead62e320daa69ce8d32"
-    },
-    {
-      "path": "tools/staff_cloth/repair_sse_ribbon.py",
-      "bytes": 7446,
-      "git_blob_sha1": "08572c8f4ef5482490ee082f2dda857f49d302cd"
+      "git_blob_sha1": "4a753e5bb743e143b397ead62e320daa69ce8d32",
+      "bytes": 2242
     },
     {
       "path": "tools/staff_cloth/STATIC_REFERENCE.json",
-      "bytes": 7492,
-      "git_blob_sha1": "0ea3b9fbe731bd091b991fadbd5f89b9246556d4"
+      "git_blob_sha1": "0ea3b9fbe731bd091b991fadbd5f89b9246556d4",
+      "bytes": 7492
+    },
+    {
+      "path": "tools/staff_cloth/nifly_mesh_audit.cpp",
+      "git_blob_sha1": "d075c08ca3f45829dd1bdb97e40cb033be5da777",
+      "bytes": 1656
+    },
+    {
+      "path": "tools/staff_cloth/repair_sse_ribbon.py",
+      "git_blob_sha1": "08572c8f4ef5482490ee082f2dda857f49d302cd",
+      "bytes": 7446
     },
     {
       "path": "tools/toam_package.py",
-      "bytes": 7250,
-      "git_blob_sha1": "d23fb89ad83d1f96371acc997f57084bd0fa7eb9"
+      "git_blob_sha1": "d23fb89ad83d1f96371acc997f57084bd0fa7eb9",
+      "bytes": 7250
     },
     {
       "path": "vcpkg.json",
-      "bytes": 465,
-      "git_blob_sha1": "1633dca68933b6f908eadc66fbed56e792f39acd"
+      "git_blob_sha1": "1633dca68933b6f908eadc66fbed56e792f39acd",
+      "bytes": 465
     }
   ]
 }

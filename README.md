@@ -1,4 +1,8 @@
-# TULL Ordinary Attack Magic v1.0.5 — Experimental
+# TULL Ordinary Attack Magic v1.0.6 R4 — Experimental
+
+[1.0.6 development archive](https://github.com/jhs31742-glitch/TULL-Ordinary-Attack-Magic/releases/tag/v1.0.6-experimental) · [Offline build and package recovery](Recovery/README.md)
+
+R4 keeps flight active across continuous exterior cells in the same world and corrects how native art requests are submitted. In-game recovery remains unverified. The optional Stances add-on is unchanged from 1.0.5.
 
 Public source, engineering/art research and the offline TULL Formation Editor.
 
@@ -18,7 +22,7 @@ Public source, engineering/art research and the offline TULL Formation Editor.
 ## Changes in 1.0.5
 The same DLL selects the audited SE/AE damage and scalar audio adapters. Exact runtime and hook preflight checks reject unsupported cases. Includes the 1.0.4 kill-attribution change and approved reduced dungeon drops; existing merchant distribution and CID INIs are unchanged.
 
-The repository carries 113 byte-exact native source files for the verified local 1.0.5 candidate. Historical DataSources/PluginRecords and runtime asset manifests remain the 1.0.3 authoring snapshot; current low-drop ESPs are provided in the install archives. See the release notes for hashes, installation and limits.
+The earlier 1.0.5 snapshot carried 113 byte-exact native source files for the verified local 1.0.5 candidate. Historical DataSources/PluginRecords and runtime asset manifests remain the 1.0.3 authoring snapshot; current low-drop ESPs are provided in the install archives. See the release notes for hashes, installation and limits.
 
 ## Prior v1.0.3 release record
 The following describes earlier verification only; it does not grant runtime acceptance to 1.0.5.

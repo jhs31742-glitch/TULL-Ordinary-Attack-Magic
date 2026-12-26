@@ -4639,3 +4639,8 @@ Optional Stances ZIP SHA256: 1AA107D582D0AF70621B51FA6FBEECA9CD8172B34339D375C03
 GitHub source tree retains the existing dependency gitlinks and license scope. Historical record/asset authoring snapshots remain1.0.3 and are identified as such; the current install ESPs are in release assets. No executable, Address Library database, private native audit or personal logs are redistributed. The user's original AE executable and installed mods/profiles/saves are unchanged.
 
 The source prerelease is explicitly authorized by the user's current request. No game boot, runtime acceptance, broad1.6.x promise, performance claim or final LOCK is inferred from publication. Future verification questions: does AE preserve damage/defense/payment behavior; do direct kills receive Experience XP; do repeated casts and load transitions preserve circle ownership and lifecycle?
+
+
+## 1.0.6 R4 recovery note
+
+Separate exterior cell transitions from worldspace changes. A native art request submission is not proof of visible playback. See the flight boundary and mock request tests in Recovery. Game testing remains outstanding.

@@ -7,6 +7,6 @@
     "url": "https://github.com/microsoft/vcpkg.git",
     "commit": "4bc07e3eb00c5a9539a5a7a83415150a9260f8db"
   },
-  "runtime": "SE1.5.97",
-  "AE": "NOT_ENABLED"
+  "runtime": "SE1.5.97 / AE1.6.1170",
+  "AE": "EXPERIMENTAL_NOT_RUNTIME_VERIFIED"
 }

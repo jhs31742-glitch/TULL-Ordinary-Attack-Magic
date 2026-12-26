@@ -1,3 +1,5 @@
+For 1.0.6 recovery, follow [the self-contained Ninja build](Recovery/README.md). The following describes the earlier submodule workflow.
+
 # Build and reproduce
 Use Windows x64 Visual Studio C++ tools, Windows SDK, CMake3.25+ and Ninja. The local verified reference build uses existing build/msvc, MSVC14.51.36231, x64-windows-static-md and pinned dependencies below. Compiling is not runtime validation.
 

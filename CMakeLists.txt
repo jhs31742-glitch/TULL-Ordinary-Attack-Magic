@@ -34,6 +34,7 @@ else()
         include(Recovery/SDK.cmake)
         recovery_test(FlightBoundary Recovery/flight_boundary_test.cpp)
         recovery_test(ArtRequest Recovery/adapter_test.cpp)
+        recovery_test(PresentationPolicy Recovery/presentation_policy.cpp)
     else()
     # Fail fast with an actionable message if the submodule wasn't checked out.
     if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lib/commonlibsse-ng/CMakeLists.txt")
