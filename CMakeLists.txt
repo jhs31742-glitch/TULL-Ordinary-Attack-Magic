@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21)
 
 project(
     ordinaryattackmagic
-    VERSION 1.0.5
+    VERSION 1.0.6
     DESCRIPTION "Ordinary Attack Magic SKSE plugin"
     LANGUAGES CXX)
 
@@ -29,6 +29,12 @@ if(PLUGIN_TESTS_ONLY)
 
 else()
 
+    option(TOAM_OFFLINE_SDK "Build with the archived SDK sources" OFF)
+    if(TOAM_OFFLINE_SDK)
+        include(Recovery/SDK.cmake)
+        recovery_test(FlightBoundary Recovery/flight_boundary_test.cpp)
+        recovery_test(ArtRequest Recovery/adapter_test.cpp)
+    else()
     # Fail fast with an actionable message if the submodule wasn't checked out.
     if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lib/commonlibsse-ng/CMakeLists.txt")
         message(FATAL_ERROR "lib/commonlibsse-ng is not checked out. Clone with --recurse-submodules, "
@@ -66,6 +72,7 @@ else()
 
     include("${CMAKE_CURRENT_SOURCE_DIR}/lib/commonlibsse-ng/cmake/CommonLibSSE.cmake")
 
+    endif()
     file(MAKE_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/src")
     configure_file("${CMAKE_CURRENT_SOURCE_DIR}/cmake/version.rc.in" "${CMAKE_CURRENT_BINARY_DIR}/src/version.rc" @ONLY)
 

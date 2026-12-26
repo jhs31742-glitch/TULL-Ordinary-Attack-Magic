@@ -25,6 +25,7 @@
 #include "Core/PresentationSettings.h"
 #include "VFX/CircleTint.h"
 #include "VFX/CircleMotion.h"
+#include "VFX/EngineArtRequest.h"
 #include "IntegratedFormMap.h"
 using namespace std::literals;
 namespace logger=SKSE::log;
@@ -112,10 +113,11 @@ bool RequestCircleArt(RE::Actor* actor,RE::BGSArtObject* art,RE::NiAVObject* nod
  if(!actor||!art||!node)return false;
  auto previous=circleRequests.find(art);
  if(previous!=circleRequests.end()&&!previous->second.acquired&&Clock()<previous->second.reuseAfter)return false;
- // SE1.5.97 ID22289 returns BOOL; acquire ref-counted objects only from ProcessLists.
- using Fn=bool(*)(RE::TESObjectREFR*,RE::BGSArtObject*,float,RE::TESObjectREFR*,bool,bool,RE::NiAVObject*,bool);
- static REL::Relocation<Fn> apply{REL::RelocationID(22289,22769)};
- const bool requested=apply(actor,art,std::min(duration,2.f),nullptr,false,false,node,false);
+ // SE/AE have no defined return status. Submission keeps the bounded ticket;
+ // actual ownership/readiness still requires the exact ProcessLists effect.
+ const bool requested=TOAM::VFX::SubmitArtRequest(actor,art,std::min(duration,2.f),node);
+ static unsigned rejectedRequests=0;
+ if(!requested&&rejectedRequests++<32)logger::warn("ARCANA_ART_REQUEST_REJECTED art={:08X} actor={:08X}",art->GetFormID(),actor->GetFormID());
  if(requested)circleRequests[art]={actor->GetHandle(),Clock()+1.2,Clock()+2.2,0,false};
  return requested;
 }
@@ -155,9 +157,15 @@ void BeforePlayerFrame(RE::PlayerCharacter* player){
 void AfterPlayerFrame(RE::PlayerCharacter* player,float dt){
  if(!gameReady||!forms.ready||!player)return;
  static RE::TESObjectCELL* observedCell=nullptr;
- auto* cell=player->GetParentCell();
- if(observedCell&&cell!=observedCell){Reset();PurgeArt();}
- observedCell=cell;
+ static RE::TESWorldSpace* observedWorld=nullptr;
+ auto* cell=player->GetParentCell();auto* world=player->GetWorldspace();
+ if(observedCell&&cell!=observedCell){
+  const bool continuous=FlightContinuousExterior(cell&&observedCell,cell&&!cell->IsInteriorCell()&&!observedCell->IsInteriorCell(),world&&world==observedWorld);
+  if(FlightActive())logger::info("FLIGHT_CELL_BOUNDARY continuousExterior={}",continuous);
+  // Preserve flight movement only; spell/VFX cleanup still runs.
+  Reset(!continuous);FlightClearSigils();FlightClearAscent();PurgeArt();
+ }
+ observedCell=cell;observedWorld=world;
  FlightFrame(player,dt);FlightUpdateRangedLegs(player,dt);
  for(int side=0;side<2;side++)if(auto* caster=player->GetMagicCaster(side==0?RE::MagicSystem::CastingSource::kLeftHand:RE::MagicSystem::CastingSource::kRightHand)){
   UpdateSentries(side,caster,player,dt);UpdateBeams(side,player,dt);UpdateRetiredCircles(side,player,dt);UpdateRetiredCircles(side,player,dt,true);UpdateBursts(side,player,dt);

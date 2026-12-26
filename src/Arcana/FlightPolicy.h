@@ -2,6 +2,10 @@
 #include <algorithm>
 #include <cmath>
 namespace Arcana {
+// Only a continuous exterior-cell crossing may retain the movement owner.
+inline constexpr bool FlightContinuousExterior(bool cellsValid,bool exteriorCells,bool sameKnownWorld) noexcept {
+ return cellsValid&&exteriorCells&&sameKnownWorld;
+}
 enum class FlightPhase { Off, Flying };
 struct FlightSettings {float speed=300,boost=650,vertical=220,takeoffSpeed=160,takeoffSeconds=.55f,response=7;bool enabled=true;};
 struct FlightVector {float x=0,y=0,z=0;};

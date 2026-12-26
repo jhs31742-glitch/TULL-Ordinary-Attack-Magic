@@ -33,7 +33,7 @@ void RefreshStaffCharge(RE::Actor* actor,const StaffResource& staff,float charge
 bool PayResource(RE::ActorMagicCaster* c,Hand& h,float base){
  if(!c||!c->actor||h.spell!=c->currentSpell||!std::isfinite(base)||base<0)return false;
  const bool staff=IsStaff(h.spell);float factor=ResourceFactor(c->actor,h.mode);
- if(!std::isfinite(factor)||factor<0)return false;
+ if(!std::isfinite(factor)||factor<0){logger::warn("ARCANA_RESOURCE_FAIL hand={} mode={} reason=COST_FACTOR factor={}",int(&h==&hands[1]),h.mode,factor);return false;}
  const float amount=base*factor;float before=0,after=0,committed=amount;
  const bool engineGodMode=!staff&&c->actor->IsPlayerRef()&&RE::PlayerCharacter::IsGodMode();
  if(staff){
@@ -54,7 +54,7 @@ bool PayResource(RE::ActorMagicCaster* c,Hand& h,float base){
  }else{
   auto* owner=c->actor->AsActorValueOwner();if(!owner)return false;
   before=owner->GetActorValue(RE::ActorValue::kMagicka);
-  if(!std::isfinite(before)||(!engineGodMode&&before+0.0001f<amount))return false;
+  if(!std::isfinite(before)||(!engineGodMode&&before+0.0001f<amount)){logger::warn("ARCANA_RESOURCE_FAIL hand={} mode={} reason=MAGICKA required={} available={}",int(&h==&hands[1]),h.mode,amount,before);return false;}
   // Compare the actual damage modifier as well as the displayed/cached total.
   // Never retry a debit or force-set Magicka: either can double-bill other hands.
   const float modifierBefore=c->actor->GetActorValueModifier(RE::ACTOR_VALUE_MODIFIER::kDamage,RE::ActorValue::kMagicka);

@@ -1,5 +1,6 @@
 #include "VFX/EngineCircle.h"
 #include "VFX/CircleMotion.h"
+#include "VFX/EngineArtRequest.h"
 #include <cmath>
 #include <cstdio>
 #include <string>
@@ -102,12 +103,10 @@ VFXHandle Spawn(RE::NiNode* parent,const RE::NiTransform& local,bool visible,Sty
   auto& s=slots[i];if(s.occupied||!resources[i])continue;
   auto generation=static_cast<std::uint16_t>(s.generation+1);if(!generation)generation=1;
   s=Slot{};s.generation=generation;s.occupied=true;s.form=forms[i];s.world=world;s.visible=visible;s.style=style;s.tint.color=color;
-  // Arcana SE97 adapter: ApplyArtObject ID22289 returns BOOL, not an effect pointer.
-  using Apply=bool(*)(RE::TESObjectREFR*,RE::BGSArtObject*,float,RE::TESObjectREFR*,bool,bool,RE::NiAVObject*,bool);
-  static REL::Relocation<Apply> apply{REL::RelocationID(22289,22769)};
-  if(!apply(player,s.form,requestLifetime,nullptr,false,false,player->Get3D(false),false)){
+  // Submission is not readiness; bounded target/form acquisition below remains mandatory.
+  if(!TOAM::VFX::SubmitArtRequest(player,s.form,requestLifetime,player->Get3D(false))){
    logger::warn("[TOAM][CP021C] REQUEST_FAILED | Slot={} | Gen={} | Form={:08X}",i,generation,s.form->GetFormID());Finish(s);return {};}
-  logger::info("[TOAM][CP021C] REQUEST_ACCEPTED | Slot={} | Gen={} | Form={:08X} | Owner={:08X} | Pixels=UNVERIFIED",i,generation,s.form->GetFormID(),player->GetFormID());
+  logger::info("[TOAM][CP021C] REQUEST_SUBMITTED | Slot={} | Gen={} | Form={:08X} | Owner={:08X} | Pixels=UNVERIFIED",i,generation,s.form->GetFormID(),player->GetFormID());
   return {static_cast<std::uint16_t>(i),generation};
  }
  static unsigned fullLogs{};if(fullLogs++<8)logger::warn("[TOAM][CP019C] POOL_FULL | Style={}",int(style));

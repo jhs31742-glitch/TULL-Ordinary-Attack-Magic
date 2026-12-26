@@ -157,8 +157,12 @@ void FlightFrame(RE::PlayerCharacter* p,float dt){
    logger::info("FLIGHT_TOGGLE_ON animationMarker={:08X}",forms.flightMarker->GetFormID());}
  }
  if(!FlightOwnsMovement())return;if(!std::isfinite(dt)||dt<=0)return;dt=std::min(dt,.05f);
- auto position=p->GetPosition();auto* cell=p->GetParentCell();bool cellTransition=cell!=flightCell&&(!cell||!flightCell||cell->IsInteriorCell()||flightCell->IsInteriorCell()||p->GetWorldspace()!=flightWorld);
- if(cellTransition||Length(position-flightLastPosition)>2048){FlightReset();return;}flightLastPosition=position;
+ auto position=p->GetPosition();auto* cell=p->GetParentCell();auto* world=p->GetWorldspace();
+ const bool continuous=FlightContinuousExterior(cell&&flightCell,cell&&flightCell&&!cell->IsInteriorCell()&&!flightCell->IsInteriorCell(),world&&world==flightWorld);
+ const bool cellTransition=cell!=flightCell&&!continuous;
+ const float displacement=Length(position-flightLastPosition);
+ if(cellTransition||!std::isfinite(displacement)||displacement>2048){logger::info("FLIGHT_SAFETY_RESET cellTransition={} displacement={}",cellTransition,displacement);FlightReset();return;}
+ flightLastPosition=position;flightCell=cell;flightWorld=world;
  FlightAscentFrame(p,dt,gameplay&&FlightActive()&&flightUp&&!flightDown);
  FlightGuardGravity(p);flightAge+=dt;FlightUpdateHum(p);auto* controls=RE::PlayerControls::GetSingleton();auto input=gameplay?controls->data.moveInputVec:RE::NiPoint2{};
  auto desired=FlightDesired(input.x,input.y,float(flightUp)-float(flightDown),p->GetAimHeading(),flightBoost,flightPhase,flightSettings,p->GetAimAngle());
